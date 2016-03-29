@@ -20,3 +20,13 @@ chapter1.save!
 monograph.ordered_members << chapter1
 monograph.save!
 ```
+
+## How to re-index Solr using the rails console
+```ruby
+ActiveFedora::Base.reindex_everything
+```
+
+Then again
+```ruby
+ActiveFedora::Base.reindex_everything
+```
