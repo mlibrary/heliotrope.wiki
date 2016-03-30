@@ -22,6 +22,11 @@ monograph.save!
 ```
 
 ## How to re-index Solr using the rails console
+
+If you re-start solr, you'll need to reindex all your fedora objects.  Otherwise, none of your monographs or files will be visible in the UI.
+
+Note:  In order to get all the objects correctly indexed, including all their associations, you need to reindex twice.
+
 ```ruby
 ActiveFedora::Base.reindex_everything
 ```
@@ -29,4 +34,14 @@ ActiveFedora::Base.reindex_everything
 Then again
 ```ruby
 ActiveFedora::Base.reindex_everything
+```
+
+## How to clean all the objects out of your fedora
+
+Not recommended for production environments, but useful for dev or test environments, when you want to start with a clean slate.  This will delete everything in fedora.
+
+In the rails console:
+```ruby
+require 'active_fedora/cleaner'
+ActiveFedora::Cleaner.clean!
 ```
