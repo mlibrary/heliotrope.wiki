@@ -7,6 +7,10 @@ vis = Hydra::AccessControls::AccessRight::VISIBILITY_TEXT_VALUE_PUBLIC
 # A monograph is required to have a title
 monograph = Monograph.new(title: ['Monograph #1'], visibility: vis)
 
+# A monograph must belong to a press:
+umich = Press.where(subdomain: 'umich').first
+monograph.press = umich.subdomain
+
 # The person who created the monograph must have edit access to the monograph
 monograph.apply_depositor_metadata('admin@example.com')
 
