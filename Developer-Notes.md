@@ -7,7 +7,7 @@ vis = Hydra::AccessControls::AccessRight::VISIBILITY_TEXT_VALUE_PUBLIC
 # A monograph is required to have a title
 monograph = Monograph.new(title: ['Monograph #1'], visibility: vis)
 
-# A monograph must belong to a press:
+# A monograph must belong to a press.  Because the monograph is stored in fedora, but the press is stored in the relational database, we use the press subdomain as the key instead of the id.
 umich = Press.where(subdomain: 'umich').first
 monograph.press = umich.subdomain
 
