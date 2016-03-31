@@ -52,11 +52,11 @@ require 'active_fedora/cleaner'
 ActiveFedora::Cleaner.clean!
 ```
 
-## Deploy application to DCE or UM Environments
+## Deploy application to DCE or UM Environments with Capistrano
 ### Deploy to DCE
-You will first need to have keys associated with your account to deploy to DCE. Before deploying, also ensure you are using a current version of Ruby and the project's gemset. The code is deployed at `/opt/heliotrope`. Within that directory the file `revisions.log` shows the GitHub commit version and the deployer. 
+You will first need to have your ssh keys associated with the deploy user on the DCE sandbox. Before deploying, also ensure you are using a current version of Ruby and the project's gemset. The code is deployed at `/opt/heliotrope`. Within that directory the file `revisions.log` shows the GitHub commit version and the deployer. The working code is defined by the symlink `current`, which points to a timestamped subdirectory of the `releases` directory. Config files containing passwords, log files, and other files and directories that should not update with every code change are stored in the `shared` directory and defined as `linked_files` and `linked_dirs` in `heliotrope/config/deploy.rb`. 
 
-From the project/heliotrope root, do:
+From the project/heliotrope root on your local machine, do:
 ```ruby
 bundle exec cap aws deploy
 ```
