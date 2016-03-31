@@ -51,3 +51,21 @@ In the rails console:
 require 'active_fedora/cleaner'
 ActiveFedora::Cleaner.clean!
 ```
+
+## Deploy application to DCE or UM Environments
+### Deploy to DCE
+You will first need to have keys associated with your account to deploy to DCE. Before deploying, also ensure you are using a current version of Ruby and the project's gemset.
+
+From the project/heliotrope root, do:
+
+```ruby
+bundle exec cap aws deploy
+```
+
+### Deploy to UM
+
+From the project/heliotrope root, do:
+
+```ruby
+bundle exec cap <env-name> deploy
+```
