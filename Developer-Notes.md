@@ -54,12 +54,16 @@ ActiveFedora::Cleaner.clean!
 
 ## Deploy application to DCE or UM Environments
 ### Deploy to DCE
-You will first need to have keys associated with your account to deploy to DCE. Before deploying, also ensure you are using a current version of Ruby and the project's gemset.
+You will first need to have keys associated with your account to deploy to DCE. Before deploying, also ensure you are using a current version of Ruby and the project's gemset. The code is deployed at `/opt/heliotrope`. Within that directory the file `revisions.log` shows the GitHub commit version and the deployer. 
 
 From the project/heliotrope root, do:
-
 ```ruby
 bundle exec cap aws deploy
+```
+
+To rollback a deployment, do:
+```ruby
+bundle exec cap <env-name> deploy:rollback
 ```
 
 ### Deploy to UM
