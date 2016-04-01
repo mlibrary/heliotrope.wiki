@@ -25,6 +25,9 @@ chapter1.save!
 # Add the section to the monograph
 monograph.ordered_members << chapter1
 monograph.save!
+
+# To see the sections that you added:
+monograph.ordered_members.to_a
 ```
 
 ## How to re-index Solr using the rails console
