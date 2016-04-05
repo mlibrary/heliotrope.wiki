@@ -14,10 +14,22 @@ To rollback a deployment, do:
 bundle exec cap <env-name> deploy:rollback
 ```
 
-### Deploy to UM
+### Deploy to UM Staging
+You can deploy the application to the UM environment, which is different than DCE's deployment, by deploying the `deploy-umich` branch.
+
+First, you'll need to setup some environment variables on the machine you're deploying from. Here's an example:
+
+```shell
+export BRANCH='deploy-umich'
+export DIR='/hydra-dev/heliotrope-testing/app'
+export HOST='nectar.umdl.umich.edu'
+export USER='aelkiss'
+export REPO='https://github.com/aelkiss/heliotrope.git'
+```
+Set `BRANCH`, `USER`, and `REPO` as you like, but keep `DIR` and `HOST` as is. You will also need to modify your setup so you can get into `nectar` without a password prompt from wherever you are deploying from. If you deploy from an existing UM server, like `tang` or `sunnyd` you should be able to ssh into `nectar` from those machines without a password prompt -- however if you are deploying from a local machine, you'll have to do some extra ssh configurations (see `ProxyCommand`).
 
 From the project/heliotrope root, do:
 
 ```ruby
-bundle exec cap <env-name> deploy
+bundle exec cap staging deploy
 ```
