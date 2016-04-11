@@ -3,3 +3,4 @@ Welcome to the Heliotrope wiki! As we work to build a publishing platform in Hyd
 ## Table of Contents
 * [Deploying the App](https://github.com/curationexperts/heliotrope/wiki/Deploying-the-App)
 * [Developer Notes](https://github.com/curationexperts/heliotrope/wiki/Developer-Notes)
+* [Import records from CSV](https://github.com/curationexperts/heliotrope/wiki/Import-records-from-CSV-files)
