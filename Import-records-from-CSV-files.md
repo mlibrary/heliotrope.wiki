@@ -4,6 +4,8 @@
 
 * Change directories to the Rails root directory
 
+* Keep in mind that if you are running these commands in a production environment, you will need to add `RAILS_ENV=production` to the beginning of each of the following commands.
+
 * You'll need to know the subdomain of the Press that the imported records will belong to.  You can run a rake task to see all the subdomains for all Presses.
 ```bash
 bundle exec rake press:list
