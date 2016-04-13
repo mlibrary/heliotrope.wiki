@@ -6,17 +6,17 @@
 
 * You'll need to know the subdomain of the Press that the imported records will belong to.  You can run a rake task to see all the subdomains for all Presses.
 ```bash
-rake press:list
+bundle exec rake press:list
 ```
 
 * If you want to see what options you can pass to the import script, you can run it with `-h` or `--help` to see the usage information:
 
 ```bash
-script/import --help
+bundle exec script/import --help
 ```
 
 * Run the import script, giving it the path to the directory where your CSV files are located, the subdomain of the Press, (and optionally, the visibility that the imported records will have).
 
 ```bash
-script/import -d /path/to/directory -p umich -v public
+bundle exec script/import -d /path/to/directory -p umich -v public
 ```
