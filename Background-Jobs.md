@@ -22,6 +22,8 @@ To see the status of recent jobs in the browser console:
 resque-web -N curation_concerns:development
 ```
 
+You can add a `-F` flag if you want to run resque-web as a foreground job instead of as a daemon.
+
 To start worker(s) to run the jobs:
 ```
 QUEUE=* VERBOSE=1 rake resque:work
