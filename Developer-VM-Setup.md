@@ -20,20 +20,28 @@ In development mode, heliotrope uses solr_wrapper and fcrepo_wrapper to install 
     `vagrant up`
 5. Connect to your VM  
     `vagrant ssh`
-6. Within your VM (at a prompt like `vagrant@hydra-devbox:~$`) change directory to the shared working directory  
+6. Install MySQL client libraries (missing from the Hydra-Camp VM)  
+    `sudo apt-get install -y libmysqlclient-dev`
+7. Within your VM (at a prompt like `vagrant@hydra-devbox:~$`) change directory to the shared working directory  
     `cd /vagrant`
-7. Edit .solr_wrapper and .fcrepo_wrapper to make changes necessary for running under a VM (see [NOTES](#notes)) for more detail)
-    a. .solr_wrapper - should be fine???
-8. Edit .fcrepo_wrapper to store data on a non-shared directory within the VM - add this line  
-    `download_dir: /var/tmp`  
-    `fcrepo_home_dir: /home/vagrant/fcrepo-data`
-9. Follow the setup instruction in the README (you can skip redis setup since it's preinstalled)
-10. You should be ready to run the server in development mode using `rake hydra:server`... but you may want to start your services separately - see [NOTES](#notes) below.
+8. Run the one-time application setup script  
+    `bin/setup`
+10. Create an initial admin user  
+    `bundle exec rake admin`  
+  then follow the prompts to add the first user
+11. Test your configuration by running your development server  
+    `bundle exec rake hydra:server`  
+  then visit the application at http://localhost:3000
+12. Edit fcrepo_wrapper_dev.yml to set the data directory to an unshared location (TODO: add detail)
+12. Start your services (open a separate vagrant shell for each & cd to the /vagrant project directory)
+    a. Solr: `bundle exec solr_wrapper --config config/solr_wrapper_dev.yml`
+    b. Fedora: `bundle exec fcrepo_wrapper --config config/fcrepo_wrapper_dev.yml`
+    c. Rails server: `bundle exec rails s -b 0.0.0.0` *NOTE: the binding is required for the VM port forwarding to work*
+
 
 ### NOTES
-**SHARED DIRECTORY** Within your VM, the project directory is shared at /vagrant - you can edit files using a GUI text editor or IDE on your host system.
+**SHARED DIRECTORY** Within your VM, the host project directory (./heliotrope) is shared at /vagrant in the guest VM - you can edit files using a GUI text editor or IDE on your host system.
 
 **SOLR & FEDORA**
-
 
 
