@@ -1,3 +1,7 @@
+## Using the Hydra Camp Vagrant VM as your development environment
+
+Follow the instructions on the [[Developer VM Setup|Developer-VM-Setup]] page.
+
 ## How to create a monograph with attached sections using the rails console
 
 ```ruby
