@@ -15,21 +15,33 @@ bundle exec cap <env-name> deploy:rollback
 ```
 
 ### Deploy to UM Staging
-You can deploy the application to the UM environment, which is different than DCE's deployment, by deploying the `deploy-umich` branch.
+You can deploy the application to the UM environment, which is different than DCE's deployment. UM requires 
 
 First, you'll need to setup some environment variables on the machine you're deploying from. Here's an example:
 
 ```shell
-export BRANCH='deploy-umich'
+export BRANCH='deploy'
 export DIR='/hydra-dev/heliotrope-testing/app'
 export HOST='nectar.umdl.umich.edu'
-export USER='aelkiss'
-export REPO='https://github.com/aelkiss/heliotrope.git'
+export USER='conorom'
+export REPO='https://github.com/curationexperts/heliotrope.git'
 ```
-Set `BRANCH`, `USER`, and `REPO` as you like, but keep `DIR` and `HOST` as is. You will also need to modify your setup so you can get into `nectar` without a password prompt from wherever you are deploying from. If you deploy from an existing UM server, like `tang` or `sunnyd` you should be able to ssh into `nectar` from those machines without a password prompt -- however if you are deploying from a local machine, you'll have to do some extra ssh configurations (see `ProxyCommand`).
+Set `BRANCH`, `USER`, and `REPO` as you like, but keep `DIR` and `HOST` as is. `BRANCH` will default to master if omitted. You will also need to modify your setup so you can get into `nectar` without a password prompt from wherever you are deploying from. If you deploy from an existing UM server, like `tang` or `sunnyd` you should be able to ssh into `nectar` from those machines without a password prompt -- however if you are deploying from a local machine, you'll have to do some extra ssh configurations (see `ProxyCommand`).
 
 From the project/heliotrope root, do:
 
 ```ruby
 bundle exec cap staging deploy
 ```
+
+Note that you can also get Capistrano to set the variables for you, which can certainly make it easier to track what you've been doing in your shell history. Note that the quotes are optional here:
+
+```ruby
+bundle exec cap staging deploy HOST='nectar.umdl.umich.edu' USER='conorom' DIR='/hydra-dev/heliotrope-testing/app' BRANCH='deploy'
+```
+
+A final caveat is to be aware that -and this should only be of concern when changing repo, the setting on the server you are deploying to (found in ./repo/config) can completely override the value you gave the Capistrano command. On nectar that file is located here (for heliotrope):
+```shell
+/hydra-dev/heliotrope-testing/app/repo/config
+```
+[Here](https://coderwall.com/p/4k1lja/fixing-capistrano-3-deployments-after-a-repository-change) is a nice explanation of this issue.
