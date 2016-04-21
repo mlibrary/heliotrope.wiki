@@ -26,7 +26,7 @@ export HOST='nectar.umdl.umich.edu'
 export USER='conorom'
 export REPO='https://github.com/curationexperts/heliotrope.git'
 ```
-Set `BRANCH`, `USER`, and `REPO` as you like, but keep `DIR` and `HOST` as is. `BRANCH` will default to master if omitted. You will also need to modify your setup so you can get into `nectar` without a password prompt from wherever you are deploying from. If you deploy from an existing UM server, like `tang` or `sunnyd` you should be able to ssh into `nectar` from those machines without a password prompt -- however if you are deploying from a local machine, you'll have to do some extra ssh configurations (see `ProxyCommand`).
+Set `BRANCH`, `USER`, and `REPO` as you like, but keep `DIR` and `HOST` as is. `BRANCH` will default to `master` if omitted. You will also need to modify your setup so you can get into `nectar` without a password prompt from wherever you are deploying from. If you deploy from an existing UM server, like `tang` or `sunnyd` you should be able to ssh into `nectar` from those machines without a password prompt -- however if you are deploying from a local machine, you'll have to do some extra ssh configurations (see `ProxyCommand`).
 
 From the project/heliotrope root, do:
 
@@ -40,7 +40,7 @@ Note that you can also get Capistrano to set the variables for you, which can ce
 bundle exec cap staging deploy HOST='nectar.umdl.umich.edu' USER='conorom' DIR='/hydra-dev/heliotrope-testing/app' BRANCH='deploy'
 ```
 
-A final caveat is to be aware that -and this should only be of concern when changing repo, the setting on the server you are deploying to (found in ./repo/config) can completely override the value you gave the Capistrano command. On nectar that file is located here (for heliotrope):
+One caveat to be aware of is that (and this should only be of concern when changing repo) the setting on the server you are deploying to (found in ./repo/config) can completely override the value you gave the Capistrano command. On nectar that file is located here (for heliotrope):
 ```shell
 /hydra-dev/heliotrope-testing/app/repo/config
 ```
