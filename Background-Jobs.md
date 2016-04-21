@@ -31,7 +31,7 @@ QUEUE=* VERBOSE=1 rake resque:work
 
 ## Installing FITS
 
-If you haven't yet, you'll need to install [FITS](http://projects.iq.harvard.edu/fits/home) or some reqeue jobs like Characterize will fail. And if one job fails, the whole thing fails.
+If you haven't yet, you'll need to install [FITS](http://projects.iq.harvard.edu/fits/home) or some resqeue jobs like Characterize will fail. And if one job fails, the whole thing fails.
 
 Download FITS and put it where Heliotrope expects it, `/usr/local/bin/fits.sh`. 
 
