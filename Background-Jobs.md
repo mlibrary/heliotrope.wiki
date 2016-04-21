@@ -39,8 +39,8 @@ Download FITS and put it where Heliotrope expects it, `/usr/local/bin/fits.sh`.
 2. `sudo ln -s /home/seth/bin/fits-0.10.1/fits.sh /usr/local/bin/fits.sh`
 3. Change the line in fits.sh from this:
 
-      . "$(dirname $BASH_SOURCE)/fits-env.sh"
+        . "$(dirname $BASH_SOURCE)/fits-env.sh"
 
 To this:
 
-      . "/path/to/your/fits-env.sh"
+        . "/path/to/your/fits-env.sh"
