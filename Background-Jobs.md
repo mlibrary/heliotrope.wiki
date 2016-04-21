@@ -15,6 +15,8 @@ You can check with the following command: `redis-cli ping`, the server should re
 To start the redis server:
 ```
 redis-server /usr/local/etc/redis.conf
+# (or on ubuntu)
+sudo redis-server /etc/redis/redis.conf
 ```
 
 To see the status of recent jobs in the browser console:
