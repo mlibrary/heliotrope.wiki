@@ -28,3 +28,16 @@ To start worker(s) to run the jobs:
 ```
 QUEUE=* VERBOSE=1 rake resque:work
 ```
+
+## Installing FITS
+
+If you haven't yet, you'll need to install [FITS](http://projects.iq.harvard.edu/fits/home) or some reqeue jobs, like Characterize will fail. And if one job fails, the whole thing fails.
+
+Download FITS and put it where Heliotrope expects it, `/usr/local/bin/fits.sh`. 
+
+1. Download fits and unzip it somewhere (I did ~/bin/fits-0.10.1/)
+2. `sudo ln -s /home/seth/bin/fits-0.10.1/fits.sh /usr/local/bin/fits.sh`
+3. Change the line in fits.sh from this:
+     . "$(dirname $BASH_SOURCE)/fits-env.sh"`
+To this:
+      . "/path/to/your/fits-env.sh"
