@@ -15,7 +15,7 @@ bundle exec cap <env-name> deploy:rollback
 ```
 
 ### Deploy to UM Staging
-You can deploy the application to the UM environment, which is different than DCE's deployment. UM requires 
+You can deploy the application to the UM environment, which is different than DCE's deployment. 
 
 First, you'll need to setup some environment variables on the machine you're deploying from. Here's an example:
 
