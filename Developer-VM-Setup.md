@@ -23,7 +23,7 @@ In development mode, heliotrope uses solr_wrapper and fcrepo_wrapper to install 
 6. Update package lists
     `sudo apt-get update`
 7. Upgrade existing packages
-    `sudo apt-get update`
+    `sudo apt-get upgrade`
 8. Install MySQL client libraries (missing from the Hydra-Camp VM)  
     `sudo apt-get install -y libmysqlclient-dev`
 9. Within your VM (at a prompt like `vagrant@hydra-devbox:~$`) change directory to the shared working directory  
