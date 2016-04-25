@@ -20,20 +20,26 @@ In development mode, heliotrope uses solr_wrapper and fcrepo_wrapper to install 
     `vagrant up`
 5. Connect to your VM  
     `vagrant ssh`
-6. Install MySQL client libraries (missing from the Hydra-Camp VM)  
+6. Update package lists
+    `sudo apt-get update`
+7. Upgrade existing packages
+    `sudo apt-get update`
+8. Install MySQL client libraries (missing from the Hydra-Camp VM)  
     `sudo apt-get install -y libmysqlclient-dev`
-7. Within your VM (at a prompt like `vagrant@hydra-devbox:~$`) change directory to the shared working directory  
+9. Within your VM (at a prompt like `vagrant@hydra-devbox:~$`) change directory to the shared working directory  
     `cd /vagrant`
-8. Run the one-time application setup script  
-    `bin/setup`
-10. Create an initial admin user  
+10. Install missing gems
+    `bundle install`
+11. Run the one-time application setup script  
+    `bundle exec bin/setup`
+12. Create an initial admin user  
     `bundle exec rake admin`  
   then follow the prompts to add the first user
-11. Test your configuration by running your development server  
+13. Test your configuration by running your development server  
     `bundle exec rake hydra:server`  
   then visit the application at http://localhost:3000
-12. Edit fcrepo_wrapper_dev.yml to set the data directory to an unshared location (TODO: add detail)
-12. Start your services (open a separate vagrant shell for each & cd to the /vagrant project directory)
+14. Edit fcrepo_wrapper_dev.yml to set the data directory to an unshared location (TODO: add detail)
+15. Start your services (open a separate vagrant shell for each & cd to the /vagrant project directory)
     a. Solr: `bundle exec solr_wrapper --config config/solr_wrapper_dev.yml`
     b. Fedora: `bundle exec fcrepo_wrapper --config config/fcrepo_wrapper_dev.yml`
     c. Rails server: `bundle exec rails s -b 0.0.0.0` *NOTE: the binding is required for the VM port forwarding to work*
