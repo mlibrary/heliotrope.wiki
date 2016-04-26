@@ -1,4 +1,4 @@
-We use Resque to run background jobs.  The job queue is stored in Redis.
+Heliotrope uses Resque to process background jobs, such as characterizing files with FITS and creating derivatives (thumbnails, web-friendly video, etc.). In production we recommend resque-pool for managing resque workers. In development, you can use the relevant rake tasks.  The job queue is stored in Redis.
 
 ## How to install Redis
 
