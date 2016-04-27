@@ -16,17 +16,18 @@ In development mode, heliotrope uses solr_wrapper and fcrepo_wrapper to install 
     `git clone https://github.com/curationexperts/heliotrope.git`
 3. Change directory to the project directory  
     `cd heliotrope`
-4. Start Vagrant  
+4. Configure Vagrant memory and cpu allocation: the provided Vagrantfile allocates 1024MB and 1 CPU to the VM, if you system has sufficient resources, edit the Vagrantfile to allocate 2048MB or 4096MB memory and 2 CPUs for better performance.
+5. Start Vagrant  
     `vagrant up`
-5. Connect to your VM  
+6. Connect to your VM  
     `vagrant ssh`
-6. Update package lists
+7. Update package lists
     `sudo apt-get update`
-7. Upgrade existing packages
+8. Upgrade existing packages
     `sudo apt-get upgrade`
-8. Install MySQL client libraries (missing from the Hydra-Camp VM)  
+9. Install MySQL client libraries (missing from the Hydra-Camp VM)  
     `sudo apt-get install -y libmysqlclient-dev`
-9. Within your VM (at a prompt like `vagrant@hydra-devbox:~$`) change directory to the shared working directory  
+10. Within your VM (at a prompt like `vagrant@hydra-devbox:~$`) change directory to the shared working directory  
     `cd /vagrant`
 10. Install missing gems
     `bundle install`
