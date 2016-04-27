@@ -47,6 +47,4 @@ Examine failures of the command that starts all three servers
     `bundle exec rake hydra:server`  
 
 Edit fcrepo_wrapper_dev.yml to set the data directory to an unshared location (TODO: add detail)
-**SOLR & FEDORA**
-
 
