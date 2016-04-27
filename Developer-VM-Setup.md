@@ -25,9 +25,9 @@ In development mode, heliotrope uses solr_wrapper and fcrepo_wrapper to install 
     `bundle exec rake admin`  
   then follow the prompts to add the first user
 8. Start your services (open a separate vagrant shell for each)
-a. Solr: `bundle exec solr_wrapper`
-b. Fedora: `bundle exec fcrepo_wrapper`
-c. Rails server: `bundle exec rails s -b 0.0.0.0`
+  a. Solr: `bundle exec solr_wrapper`
+  b. Fedora: `bundle exec fcrepo_wrapper`
+  c. Rails server: `bundle exec rails s -b 0.0.0.0`
 then visit the application at http://localhost:3000
 
 ### NOTES
