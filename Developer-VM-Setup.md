@@ -16,9 +16,8 @@ In development mode, heliotrope uses solr_wrapper and fcrepo_wrapper to install 
     `git clone https://github.com/curationexperts/heliotrope.git`
 3. Change directory to the project directory  
     `cd heliotrope`
-4. Configure Vagrant memory and cpu allocation: the provided Vagrantfile allocates 1024MB and 1 CPU to the VM, if you system has sufficient resources, edit the Vagrantfile to allocate 2048MB or 4096MB memory and 2 CPUs for better performance.
+4. Configure Vagrant memory and cpu allocation: the provided Vagrantfile allocates 1792MB and 2 CPU to the VM, which should be enough for our purposes (see notes below).
 5. Start Vagrant (creates machine, provisions its packages and gems, performs initial Fedora setup - see bootstrap.sh)
-
     `vagrant up`
 6. Connect to your VM
 
@@ -38,6 +37,10 @@ then follow the prompts to add the first user
 then visit the application at http://localhost:3000
 
 ### NOTES
+**VM CPU/RAM allocation
+If your system has sufficient resources, edit the Vagrantfile to allocate 2048MB or 4096MB memory and more CPUs for better performance. Reducing the RAM value may require restricting the maximum RAM value used by the JVM. One way of doing this is by exporting this environment variable:
+`export _JAVA_OPTIONS="-Xmx600m"`
+
 **SHARED DIRECTORY** Within your VM, the host project directory (./heliotrope) is shared at /vagrant in the guest VM - you can edit files using a GUI text editor or IDE on your host system.
 
 the rails server 0.0.0.0 binding is required for the VM port forwarding to work
