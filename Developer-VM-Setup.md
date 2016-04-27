@@ -18,16 +18,23 @@ In development mode, heliotrope uses solr_wrapper and fcrepo_wrapper to install 
     `cd heliotrope`
 4. Configure Vagrant memory and cpu allocation: the provided Vagrantfile allocates 1024MB and 1 CPU to the VM, if you system has sufficient resources, edit the Vagrantfile to allocate 2048MB or 4096MB memory and 2 CPUs for better performance.
 5. Start Vagrant (creates machine, provisions its packages and gems, performs initial Fedora setup - see bootstrap.sh)
+
     `vagrant up`
 6. Connect to your VM
+
     `vagrant ssh`
 7. Create an initial admin user
+
     `bundle exec rake admin`  
 then follow the prompts to add the first user
 8. Start your services (open a separate vagrant shell for each)
+
     a. Solr: `bundle exec solr_wrapper`
+
     b. Fedora: `bundle exec fcrepo_wrapper`
+
     c. Rails server: `bundle exec rails s -b 0.0.0.0`
+
 then visit the application at http://localhost:3000
 
 ### NOTES
