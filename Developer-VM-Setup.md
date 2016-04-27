@@ -19,33 +19,33 @@ In development mode, heliotrope uses solr_wrapper and fcrepo_wrapper to install 
 4. Configure Vagrant memory and cpu allocation: the provided Vagrantfile allocates 1024MB and 1 CPU to the VM, if you system has sufficient resources, edit the Vagrantfile to allocate 2048MB or 4096MB memory and 2 CPUs for better performance.
 5. Start Vagrant  
     `vagrant up`
-*Note* steps 7 through 11 should be automatically completed by bootstrap.sh as soon as the VM is created. If there are no failures, login to the VM (step 6) and skip to step 12.
 6. Connect to your VM  
     `vagrant ssh`
-7. Update package lists
+7*. Update package lists
     `sudo apt-get update`
-8. Upgrade existing packages
+8*. Upgrade existing packages
     `sudo apt-get upgrade`
-9. Install MySQL client libraries (missing from the Hydra-Camp VM)  
+9*. Install MySQL client libraries (missing from the Hydra-Camp VM)  
     `sudo apt-get install -y libmysqlclient-dev`
-10. Within your VM (at a prompt like `vagrant@hydra-devbox:~$`) change directory to the shared working directory  
+10*. Within your VM (at a prompt like `vagrant@hydra-devbox:~$`) change directory to the shared working directory  
     `cd /vagrant`
-10. Install missing gems
+11*. Install missing gems
     `bundle install`
-11. Run the one-time application setup script  
+12*. Run the one-time application setup script  
     `bundle exec bin/setup`
-12. Create an initial admin user  
+13. Create an initial admin user  
     `bundle exec rake admin`  
   then follow the prompts to add the first user
-13. Test your configuration by running your development server  
+14. Test your configuration by running your development server  
     `bundle exec rake hydra:server`  
   then visit the application at http://localhost:3000
-14. Edit fcrepo_wrapper_dev.yml to set the data directory to an unshared location (TODO: add detail)
-15. Start your services (open a separate vagrant shell for each & cd to the /vagrant project directory)
+15. Edit fcrepo_wrapper_dev.yml to set the data directory to an unshared location (TODO: add detail)
+16. Start your services (open a separate vagrant shell for each & cd to the /vagrant project directory)
     a. Solr: `bundle exec solr_wrapper --config config/solr_wrapper_dev.yml`
     b. Fedora: `bundle exec fcrepo_wrapper --config config/fcrepo_wrapper_dev.yml`
     c. Rails server: `bundle exec rails s -b 0.0.0.0` *NOTE: the binding is required for the VM port forwarding to work*
 
+* steps 7 through 11 should be automatically completed by bootstrap.sh as soon as the VM is created. If there are no failures, login to the VM (step 6) and then skip to step 12.
 
 ### NOTES
 **SHARED DIRECTORY** Within your VM, the host project directory (./heliotrope) is shared at /vagrant in the guest VM - you can edit files using a GUI text editor or IDE on your host system.
