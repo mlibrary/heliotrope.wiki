@@ -28,7 +28,7 @@ In development mode, heliotrope uses solr_wrapper and fcrepo_wrapper to install 
     a. Solr: `bundle exec solr_wrapper`
     b. Fedora: `bundle exec fcrepo_wrapper`
     c. Rails server: `bundle exec rails s -b 0.0.0.0`
-    then visit the application at http://localhost:3000
+then visit the application at http://localhost:3000
 
 ### NOTES
 **SHARED DIRECTORY** Within your VM, the host project directory (./heliotrope) is shared at /vagrant in the guest VM - you can edit files using a GUI text editor or IDE on your host system.
