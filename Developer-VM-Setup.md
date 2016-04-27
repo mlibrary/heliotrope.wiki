@@ -13,21 +13,21 @@ In development mode, heliotrope uses solr_wrapper and fcrepo_wrapper to install 
 
 1. Install Vagrant & VirtualBox following the instructions on their websites.
 2. Open a terminal window and clone the project repo  
-`git clone https://github.com/curationexperts/heliotrope.git`
+    `git clone https://github.com/curationexperts/heliotrope.git`
 3. Change directory to the project directory  
-`cd heliotrope`
+    `cd heliotrope`
 4. Configure Vagrant memory and cpu allocation: the provided Vagrantfile allocates 1024MB and 1 CPU to the VM, if you system has sufficient resources, edit the Vagrantfile to allocate 2048MB or 4096MB memory and 2 CPUs for better performance.
 5. Start Vagrant (creates machine, provisions its packages and gems, performs initial Fedora setup - see bootstrap.sh)
-`vagrant up`
+    `vagrant up`
 6. Connect to your VM
-`vagrant ssh`
+    `vagrant ssh`
 7. Create an initial admin user
-`bundle exec rake admin`  
+    `bundle exec rake admin`  
 then follow the prompts to add the first user
 8. Start your services (open a separate vagrant shell for each)
-  a. Solr: `bundle exec solr_wrapper`
-  b. Fedora: `bundle exec fcrepo_wrapper`
-  c. Rails server: `bundle exec rails s -b 0.0.0.0`
+    a. Solr: `bundle exec solr_wrapper`
+    b. Fedora: `bundle exec fcrepo_wrapper`
+    c. Rails server: `bundle exec rails s -b 0.0.0.0`
 then visit the application at http://localhost:3000
 
 ### NOTES
