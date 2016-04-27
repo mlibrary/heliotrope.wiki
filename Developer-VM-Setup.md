@@ -19,6 +19,7 @@ In development mode, heliotrope uses solr_wrapper and fcrepo_wrapper to install 
 4. Configure Vagrant memory and cpu allocation: the provided Vagrantfile allocates 1024MB and 1 CPU to the VM, if you system has sufficient resources, edit the Vagrantfile to allocate 2048MB or 4096MB memory and 2 CPUs for better performance.
 5. Start Vagrant  
     `vagrant up`
+*Note* steps 7 through 11 should be automatically completed by bootstrap.sh as soon as the VM is created. If there are no failures, login to the VM (step 6) and skip to step 12.
 6. Connect to your VM  
     `vagrant ssh`
 7. Update package lists
