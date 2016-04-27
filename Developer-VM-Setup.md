@@ -21,13 +21,13 @@ In development mode, heliotrope uses solr_wrapper and fcrepo_wrapper to install 
     `vagrant up`
 6. Connect to your VM
     `vagrant ssh`
-7. Create an initial admin user  
+7. Create an initial admin user
     `bundle exec rake admin`  
   then follow the prompts to add the first user
 8. Start your services (open a separate vagrant shell for each)
-  a. Solr: `bundle exec solr_wrapper`
-  b. Fedora: `bundle exec fcrepo_wrapper`
-  c. Rails server: `bundle exec rails s -b 0.0.0.0`
+    a. Solr: `bundle exec solr_wrapper`
+    b. Fedora: `bundle exec fcrepo_wrapper`
+    c. Rails server: `bundle exec rails s -b 0.0.0.0`
 then visit the application at http://localhost:3000
 
 ### NOTES
@@ -36,9 +36,8 @@ then visit the application at http://localhost:3000
 the rails server 0.0.0.0 binding is required for the VM port forwarding to work
 
 **TODO**
-Examine failures of
+Examine failures of the command that starts all three servers
     `bundle exec rake hydra:server`  
-  
 
 Edit fcrepo_wrapper_dev.yml to set the data directory to an unshared location (TODO: add detail)
 **SOLR & FEDORA**
