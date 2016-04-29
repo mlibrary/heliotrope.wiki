@@ -26,7 +26,7 @@ QUEUE=* VERBOSE=1 rake resque:work
 
 ## Viewing background jobs
 
-Resque-web is mounted onto the rails app, but is only available to platform-level admin users (superadmins). To see the status of recent jobs in the resque-web console, start up the server and navigate in a browser to:
+Resque-web is mounted onto the rails app, but is only available to platform-level admin users (superadmins). To see the status of recent jobs in the resque-web console, start up the server, log in as a platform admin, then navigate your browser to:
 
 [http://localhost:3000/resque](http://localhost:3000/resque)
 
