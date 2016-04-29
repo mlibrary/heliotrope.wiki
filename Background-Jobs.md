@@ -28,7 +28,7 @@ QUEUE=* VERBOSE=1 rake resque:work
 
 Resque-web is mounted onto the rails app, but is only available to platform-level admin users (superadmins). To see the status of recent jobs in the resque-web console, start up the server and navigate in a browser to:
 
-http://localhost:3000/resque
+[http://localhost:3000/resque](http://localhost:3000/resque)
 
 ## Installing FITS
 
