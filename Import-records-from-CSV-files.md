@@ -20,5 +20,5 @@ bundle exec script/import --help
 * Run the import script, giving it the path to the directory where your CSV files are located, the subdomain of the Press, (and optionally, the visibility that the imported records will have).
 
 ```bash
-bundle exec script/import -d /path/to/directory -p umich -v public
+bundle exec script/import -d /path/to/directory -p michigan -v public
 ```
