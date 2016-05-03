@@ -67,14 +67,16 @@ Use the `where` method with the solr key that you want to query.
 # Find the first 2 Monograph records that belong to a certain press:
 Monograph.where(press_sim: 'umich').limit(2)
 
-# Wildcard search for records that begin with 'subt' (such as 'Subtitle' or 'Subtle'):
+# Wildcard search for records that begin with 'subt'
+# (such as 'Subtitle' or 'Subtle'):
 Monograph.where('title_tesim:subt*')
 
 # If you want to see the titles:
 Monograph.where('title_tesim:subt*').map(&:title)
 
-# Note that this similar query won't work.  You'll get 0 results, even if there are
-# titles that match your wildcard.  The way we have solr configured, if you want to
-# do stemmed or wildcard queries, you need to use the *_tesim keys for the query.
+# Note that this similar query won't work.  You'll get 0 results, even if
+# there are titles that match your wildcard.  The way we have solr configured,
+# if you want to do stemmed or wildcard queries, you need to use the *_tesim
+# keys for the query.
 Monograph.where('title_sim:subt*')  # This won't work
 ```
