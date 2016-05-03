@@ -49,9 +49,9 @@ Then again
 ActiveFedora::Base.reindex_everything
 ```
 
-## How to clean all the objects out of your fedora
+## How to delete all records out of fedora and solr
 
-Not recommended for production environments, but useful for dev or test environments, when you want to start with a clean slate.  This will delete everything in fedora.
+Not recommended for production environments, but useful for dev or test environments, when you want to start with a clean slate.  This will delete everything in fedora and solr.
 
 In the rails console:
 ```ruby
