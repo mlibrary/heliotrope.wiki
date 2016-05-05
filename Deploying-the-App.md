@@ -40,6 +40,10 @@ Note that you can also get Capistrano to set the variables for you, which can ce
 bundle exec cap staging deploy HOST='nectar.umdl.umich.edu' USER='conorom' DIR='/hydra-dev/heliotrope-testing/app' BRANCH='deploy'
 ```
 
+View the application at:
+
+[http://heliotrope-testing.hydra.lib.umich.edu/]
+
 One caveat to be aware of is that (and this should only be of concern when changing repo) the setting on the server you are deploying to (found in ./repo/config) can completely override the value you gave the Capistrano command. On nectar that file is located here (for heliotrope):
 ```shell
 /hydra-dev/heliotrope-testing/app/repo/config
