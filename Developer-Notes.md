@@ -9,7 +9,7 @@ Follow the instructions on the [[Developer VM Setup|Developer-VM-Setup]] page.
 vis = Hydra::AccessControls::AccessRight::VISIBILITY_TEXT_VALUE_PUBLIC
 
 # Decide which press the monograph will belong to
-press = Press.where(subdomain: 'umich').first
+press = Press.where(subdomain: 'michigan').first
 
 # A monograph is required to have a title and a press.
 # Because the monograph is stored in fedora, but the press is stored
