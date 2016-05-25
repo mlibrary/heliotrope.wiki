@@ -32,7 +32,7 @@ Resque-web is mounted onto the rails app, but is only available to platform-leve
 
 ## Checking Resque Pool Status on U-M deployment
 
-On `nectar.umdl.umichi.edu` There is a script to check if heliotrope's resque pool is running at:
+On `nectar.umdl.umichi.edu` there is a script to check if heliotrope's resque pool is running at:
 
 `/hydra-dev/heliotrope-testing/bin/check_resque_pool`
 
