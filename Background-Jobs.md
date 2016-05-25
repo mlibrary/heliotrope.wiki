@@ -30,6 +30,12 @@ Resque-web is mounted onto the rails app, but is only available to platform-leve
 
 [http://localhost:3000/resque](http://localhost:3000/resque)
 
+## Checking Resque Pool Status on U-M deployment
+
+On `nectar.umdl.umichi.edu` There is a script to check if heliotrope's resque pool is running at:
+
+`/hydra-dev/heliotrope-testing/bin/check_resque_pool`
+
 ## Installing FITS
 
 If you haven't yet, you'll need to install [FITS](http://projects.iq.harvard.edu/fits/home) or some resque jobs like Characterize will fail. And if one job fails, the whole thing fails.
