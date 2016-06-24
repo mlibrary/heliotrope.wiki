@@ -1,4 +1,4 @@
-Welcome to the Heliotrope wiki! As we work to build a publishing platform in Hydra, feel free to add developer notes, documentation and other useful information that can be used as foundation for Michigan Publishing's documentation of the platform and also shared back with the wider Hydra community.
+As we work to build a publishing platform using Hydra, this wiki is a place for developer notes, documentation, and other useful information related to the Fulcrum project.
 
 ## Table of Contents
 * [Background Jobs (Resque and Redis)](https://github.com/curationexperts/heliotrope/wiki/Background-Jobs)
