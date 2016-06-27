@@ -5,6 +5,18 @@ Each metadata field in Heliotrope is mapped to a RDF predicate, has a set cardin
 | Field Name       | RDF Predicate           | Cardinality   | Data type      | Validations | Custom? |
 | ---------------- | ----------------------- | ------------- | -------------- | ----------- | ------- |
 | Title            | RDF::Vocab::DC.title    | single        | string         | required    | No      |
+| Primary creator (family name) | RDF
+| Primary creator (given name) | RDF
+| Description      | 
+| Date published   | RDF::Vocab::SCHEMA.datePublished |
+| ISBN (print)     | RDF::Vocab::SCHEMA.isbn  |
+| ISBN (e-book)    | RDF::Vocab::SCHEMA.isbn  |
+| Subject          |
+| Copyright Holder | RDF::Vocab::SCHEMA.sameAs |
+| License          |
+| Buy Book URL     |
+| Publisher        |
+| Sub-brand        |
 
 ## Section
 
