@@ -2,11 +2,13 @@ Each metadata field in Heliotrope is mapped to a RDF predicate, has a set cardin
 
 ## Monograph
 
-| Field Name       | RDF Predicate           | Cardinality   | Data type      | Validations | Custom? |
-| ---------------- | ----------------------- | ------------- | -------------- | ----------- | ------- |
-| Title            | RDF::Vocab::DC.title    | single        | string         | required    | No      |
+| Field Name       | RDF Predicate           | Single/Multi  | Data type      | Validations | Indexed? | Custom? |
+| ---------------- | ----------------------- | ------------- | -------------- | ----------- | -------- | ------- |
+| Title            | RDF::Vocab::DC.title    | single        | string         | required    | Yes      | No      |
+| Press
 | Primary creator (family name) | RDF
 | Primary creator (given name) | RDF
+| Contributor      | RDF::
 | Description      | 
 | Date published   | RDF::Vocab::SCHEMA.datePublished |
 | ISBN (print)     | RDF::Vocab::SCHEMA.isbn  |
@@ -16,7 +18,7 @@ Each metadata field in Heliotrope is mapped to a RDF predicate, has a set cardin
 | License          |
 | Buy Book URL     |
 | Publisher        |
-| Sub-brand        |
+| Sub brand        |
 
 ## Section
 
