@@ -1,27 +1,4 @@
-Each metadata field in Heliotrope is mapped to a RDF predicate, has a set cardinality, and data type. This page documents this information for each object type in the repository.
+Most object's metadata fields in Heliotrope are mapped to a RDF predicate, have a set cardinality, and data type. This page provides a space to document this information for each object type in the repository.
 
-## Monograph
+The mappings are currently in-flux but documented in a [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Xzod0SL-Dev1Bh5TklU0OuvSsQhErfG_huDP3dpLcPo/edit?usp=sharing). Each object's mappings are confined to their own sheet tab (toggle a different sheet with the tabs in the bottom of the page).
 
-| Field Name       | RDF Predicate           | Single/Multi  | Data type      | Validations | Indexed? | Custom? |
-| ---------------- | ----------------------- | ------------- | -------------- | ----------- | -------- | ------- |
-| Title            | RDF::Vocab::DC.title    | single        | string         | required    | Yes      | No      |
-| Press
-| Primary creator (family name) | RDF
-| Primary creator (given name) | RDF
-| Contributor      | RDF::
-| Description      | 
-| Date published   | RDF::Vocab::SCHEMA.datePublished |
-| ISBN (print)     | RDF::Vocab::SCHEMA.isbn  |
-| ISBN (e-book)    | RDF::Vocab::SCHEMA.isbn  |
-| Subject          |
-| Copyright Holder | RDF::Vocab::SCHEMA.sameAs |
-| License          |
-| Buy Book URL     |
-| Publisher        |
-| Sub brand        |
-
-## Section
-
-## Asset
-
-## File
