@@ -2,6 +2,7 @@ As we work to build a publishing platform using Hydra, this wiki is a place for 
 
 ## Table of Contents
 * [Background Jobs (Resque and Redis)](https://github.com/curationexperts/heliotrope/wiki/Background-Jobs)
+* [Contributing] (https://github.com/curationexperts/heliotrope/wiki/Contributing)
 * [Deploying the App](https://github.com/curationexperts/heliotrope/wiki/Deploying-the-App)
 * [Developer Notes](https://github.com/curationexperts/heliotrope/wiki/Developer-Notes)
 * [Developer VM Setup](https://github.com/curationexperts/heliotrope/wiki/Developer-VM-Setup)
