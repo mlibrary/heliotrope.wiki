@@ -13,6 +13,8 @@ cd /hydra-dev/heliotrope-deploy
 be cap staging deploy
 ```
 
+Part of the deploy process is a question asking you which branch you'd like to deploy. Either enter a specific branch, or just hit `enter` for `master`. _The deploy process will not complete without your input_. 
+
 This process is the same with both `preview` and `production` deploy targets. From nectar do:
 
 ```
