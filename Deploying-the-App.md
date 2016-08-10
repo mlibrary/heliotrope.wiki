@@ -24,7 +24,7 @@ be cap preview deploy
 be cap production deploy
 ```
 
-It's theoretically possible to deploy from your local environment if you want to, but you do need to checkout and install the `heliotrope-deploy` project in order to do so. The repo is at `nectar:/hydra-dev/bare-repos/heliotrope-deploy.git`. If you get it working, update this wiki page with instructions.
+It's theoretically possible to deploy from your local environment if you want to, but you need to checkout and install the `heliotrope-deploy` project in order to do so. The repo is at `nectar:/hydra-dev/bare-repos/heliotrope-deploy.git`. If you get it working, update this wiki page with instructions.
 
 
 View the application(s) at:
