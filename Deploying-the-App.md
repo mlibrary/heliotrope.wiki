@@ -2,7 +2,7 @@
 ### Capistrano Overview
 With Capistrano, the code is deployed to `/hydra-dev/heliotrope-{$target}` (or another directory as defined by the `:deploy_to` setting such as '/hydra' in production). Within that directory the file `revisions.log` shows the GitHub commit version and the deployer. The working code is defined by the symlink `current`, which points to a timestamped subdirectory of the `releases` directory. Config files containing passwords, log files, and other files and directories that should not update with every code change are stored in the `shared` directory and defined as `:linked_files` and `:linked_dirs`.
 
-### Deploy to UM Staging
+### Deploy to UM
 
 Deployment and all Capistrano configuration is in the `heliotrope-deploy` project. You need to run deploys from within that project. On nectar, thats `/hydra-dev/heliotrope-deploy`.
 
