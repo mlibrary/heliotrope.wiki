@@ -8,4 +8,4 @@ As we work to build a publishing platform using Hydra, this wiki is a place for 
 * [Developer VM Setup](https://github.com/curationexperts/heliotrope/wiki/Developer-VM-Setup)
 * [Import records from CSV](https://github.com/curationexperts/heliotrope/wiki/Import-records-from-CSV-files)
 * [Metadata Fields](https://github.com/mlibrary/heliotrope/wiki/Metadata-Fields)
-
+* [Mac-OS-X-Setup-Guide](https://github.com/mlibrary/heliotrope/wiki/Mac-OS-X-Setup-Guide)
