@@ -3,13 +3,6 @@ These are the steps I took to setup a heliotrope development environment on a Ma
 _Disclaimer: There are more ways than one to skin a cat, so are there more ways than one of setting up your development environment.  I have no interest in promoting one tool over another these are simply the tools I chose and the steps I took.  Feel free to substitute for an equivalent tools of your choice as you deem necessary._
 
 _Note: You could install [Homebrew](http://brew.sh/) (or [MacPorts](https://www.macports.org/)) first and then use it to install everything else to manage multiple versions of all your tools!_
-   
-1. [X-Code](#X-Code)
-2. [Git](#Git)
-3. [Homebrew](#Homebrew)
-4. [Java](#Java)
-5. [Ruby](#Ruby) 
-
 ***
 #X-Code
 I already had [X-Code](https://developer.apple.com/xcode/) installed but in the past I've installed from the App Store.    Sourabh installs [X-Code](https://developer.apple.com/xcode/) from the command line, <http://sourabhbajaj.com/mac-setup/Xcode/README.html>, then immediately installs the [X-Code](https://developer.apple.com/xcode/) command line tools.
