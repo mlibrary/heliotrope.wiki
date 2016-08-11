@@ -1,6 +1,6 @@
 These are the steps I took to setup a heliotrope development environment on a MacBook Pro (Retina, 13-inch, Early 2015) running OS X El Capitan (Version 10.11.6) in August of 2016.  This guide assumes you have Admin privileges on your MacBook Pro and no development tools installed.  For detail instructions on how to setup each individual tool I'll refer you to [Sourabh Bajaj](http://sourabhbajaj.com/) who wrote an excellent open source book [Mac OS X Setup Guide](http://sourabhbajaj.com/mac-setup/) that gives step by step instructions on setting up a developer environment on Mac OS.
 
-_Disclaimer: There are more ways than one to skin a cat, so are there more ways than one of setting up your development environment.  I have no interest in promoting one tool over another these are simply the tools I chose and the steps I took.  Feel free to substitute for an equivalent tools of your choice as you deem necessary._
+_Disclaimer: There are more ways than one to skin a cat, so are there more ways than one to setting up your development environment.  I have no interest in promoting one tool over another these are simply the tools I chose and the steps I took.  Feel free to substitute equivalent tools of your choice as you deem necessary._
 
 _Note: You could install [Homebrew](http://brew.sh/) (or [MacPorts](https://www.macports.org/)) first and then use it to install everything else to manage multiple versions of all your tools!_
 ***
@@ -11,11 +11,14 @@ I already had X-Code installed but in the past I've installed from the App Store
 When I attempted to use Git for the first time from the command line I was walked through installing the X-Code command line tools which include Git.  [Sourabh](http://sourabhbajaj.com/mac-setup/Xcode/README.html) uses Homebrew to install Git. 
 ***
 #[Homebrew](http://brew.sh/)
-To install Homebrew I just cut and pasted the command as per instructions on the website.  [Sourabh](http://sourabhbajaj.com/mac-setup/Homebrew/README.html) does so the same thing. 
+To install Homebrew I just cut and pasted the command as per instructions on the website.  [Sourabh](http://sourabhbajaj.com/mac-setup/Homebrew/README.html) seems to have done the same thing. 
 ***
-#Java
-[Sourabh](http://sourabhbajaj.com/mac-setup/Java/README.html)
+#[Java](https://www.java.com/en/)
+The first thing I did was install [jenv](http://www.jenv.be/) using Homebrew which is a lot like [rbenv](http://rbenv.org/).  Once jenv was installed I used the jenv add command to get the latest version of Java from Oracle.  [Sourabh](http://sourabhbajaj.com/mac-setup/Java/README.html) directly install Java from Oracle.
 ***
-#Ruby
-[Sourabh](http://sourabhbajaj.com/mac-setup/Ruby/README.html)
+#[Ruby](https://www.ruby-lang.org/en/)
+The first thing I did was install [rbenv](http://rbenv.org/) using Homebrew, <https://github.com/rbenv/rbenv#homebrew-on-mac-os-x>.  Then I added ruby-build to rbenv and installed a version of ruby.  Made the newly installed ruby my active ruby and installed the bundle gem. [Sourabh](http://sourabhbajaj.com/mac-setup/Ruby/README.html) installs a few other things as well, including rails.
+***
+[[Heliotrope|Home]]
+Then I followed the instructions in the Heliotrope [README.md](https://github.com/mlibrary/heliotrope/README.md).
 
