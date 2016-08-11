@@ -20,5 +20,5 @@ The first thing I did was install [jenv](http://www.jenv.be/) using Homebrew whi
 The first thing I did was install [rbenv](http://rbenv.org/) using Homebrew, <https://github.com/rbenv/rbenv#homebrew-on-mac-os-x>.  Then I added ruby-build to rbenv and installed a version of ruby.  Made the newly installed ruby my active ruby and installed the bundle gem. [Sourabh](http://sourabhbajaj.com/mac-setup/Ruby/README.html) installs a few other things as well, including rails.
 ***
 #[[Heliotrope|Home]]
-Then I followed the instructions in the Heliotrope [README.md](README.md).
+Then I followed the instructions in the Heliotrope [README.md](https://github.com/mlibrary/heliotrope/blob/master/README.md).
 
