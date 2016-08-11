@@ -12,14 +12,17 @@ _Note: You could install [Homebrew](http://brew.sh/) (or [MacPorts](https://www.
 
 ***
 #X-Code
-I already had [X-Code](https://developer.apple.com/xcode/) installed but in the past I've installed from the App Store.  When I attempted to use [Git](https://git-scm.com/) for the first time I was walked through installing the [X-Code](https://developer.apple.com/xcode/) command line tools.  Sourabh installs [X-Code](https://developer.apple.com/xcode/) from the command line, <http://sourabhbajaj.com/mac-setup/Xcode/README.html>, then immediately installs the [X-Code](https://developer.apple.com/xcode/) command line tools.
+I already had [X-Code](https://developer.apple.com/xcode/) installed but in the past I've installed from the App Store.    Sourabh installs [X-Code](https://developer.apple.com/xcode/) from the command line, <http://sourabhbajaj.com/mac-setup/Xcode/README.html>, then immediately installs the [X-Code](https://developer.apple.com/xcode/) command line tools.
 ***
 #Git
-I already had [Git](https://git-scm.com/) installed, well sort of, it was installed when [X-Code](https://developer.apple.com/xcode/) installed the command line tools.  Sourabh uses [Homebrew](http://brew.sh/) to install [Git](https://git-scm.com/), <http://sourabhbajaj.com/mac-setup/Xcode/README.html> 
+When I attempted to use [Git](https://git-scm.com/) for the first time I was walked through installing the [X-Code](https://developer.apple.com/xcode/) command line tools.  
+
+Sourabh uses [Homebrew](http://brew.sh/) to install [Git](https://git-scm.com/); <http://sourabhbajaj.com/mac-setup/Xcode/README.html> 
 ***
 #Homebrew
-[Homebrew](http://brew.sh/)
-<http://sourabhbajaj.com/mac-setup/Homebrew/README.html>
+To install [Homebrew](http://brew.sh/) I just cut and pasted the command as per instructions on the website.  
+
+Sourabh does something similar; <http://sourabhbajaj.com/mac-setup/Homebrew/README.html>
 ***
 #Java
 <http://sourabhbajaj.com/mac-setup/Java/README.html>
