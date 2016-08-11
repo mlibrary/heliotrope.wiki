@@ -8,4 +8,4 @@ As we work to build a publishing platform using Hydra, this wiki is a place for 
 * [[Developer VM Setup|Developer-VM-Setup]]
 * [[Import records from CSV|Import-records-from-CSV-files]]
 * [[Metadata Fields|Metadata-Fields]]
-* [[Mac OS X Setup Guide|Mac-OS-X-Setup-Guide]]
+
