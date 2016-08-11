@@ -50,7 +50,7 @@ $ brew update
 $ brew install mysql
 $ brew install clamav
 ```
-I attempt a bundle install for a second time and it still failed.  After some googling I came across this fix:
+I attempted a bundle install for a second time and it still failed.  After some googling I came across this fix:
 ```
 $ brew install openssl
 $ bundle config build.clamav --with-opt-include=/usr/local/Cellar/openssl/1.0.2h_1/include
