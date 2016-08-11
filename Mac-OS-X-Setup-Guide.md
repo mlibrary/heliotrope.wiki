@@ -5,12 +5,11 @@ _Disclaimer: There are more ways than one to skin a cat, so are there more ways 
 _Note: You could install [Homebrew](http://brew.sh/) (or [MacPorts](https://www.macports.org/)) first and then use it to install everything else to manage multiple versions of all your tools!_
 ***
 #X-Code
-I already had [X-Code](https://developer.apple.com/xcode/) installed but in the past I've installed from the App Store.    Sourabh installs [X-Code](https://developer.apple.com/xcode/) from the command line, <http://sourabhbajaj.com/mac-setup/Xcode/README.html>, then immediately installs the [X-Code](https://developer.apple.com/xcode/) command line tools.
+I already had [X-Code](https://developer.apple.com/xcode/) installed but in the past I've installed from the App Store.[Sourabh](http://sourabhbajaj.com/mac-setup/Xcode/README.html) installs [X-Code](https://developer.apple.com/xcode/) from the command line then immediately installs the [X-Code](https://developer.apple.com/xcode/) command line tools.
 ***
 #Git
 When I attempted to use [Git](https://git-scm.com/) for the first time I was walked through installing the [X-Code](https://developer.apple.com/xcode/) command line tools.  
-
-Sourabh uses [Homebrew](http://brew.sh/) to install [Git](https://git-scm.com/); <http://sourabhbajaj.com/mac-setup/Xcode/README.html> 
+[Sourabh](http://sourabhbajaj.com/mac-setup/Xcode/README.html) uses [Homebrew](http://brew.sh/) to install [Git](https://git-scm.com/). 
 ***
 #Homebrew
 To install [Homebrew](http://brew.sh/) I just cut and pasted the command as per instructions on the website.  
