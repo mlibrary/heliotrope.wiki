@@ -20,5 +20,13 @@ The first thing I did was install [jenv](http://www.jenv.be/) using Homebrew whi
 The first thing I did was install [rbenv](http://rbenv.org/) using Homebrew, <https://github.com/rbenv/rbenv#homebrew-on-mac-os-x>.  Then I added ruby-build to rbenv and installed a version of ruby.  Made the newly installed ruby my active ruby and installed the bundle gem. [Sourabh](http://sourabhbajaj.com/mac-setup/Ruby/README.html) installs a few other things as well, including rails.
 ***
 #[[Heliotrope|Home]]
-Then I followed the instructions in the Heliotrope [README.md](https://github.com/mlibrary/heliotrope/blob/master/README.md).
+Then I followed the instructions in the Heliotrope [README.md](https://github.com/mlibrary/heliotrope/blob/master/README.md) which failed during the bundle install step.  I then manually translated the steps inside of [bootstrap.sh](https://github.com/mlibrary/heliotrope/blob/master/bootstrap.sh), ignoring the cd /vagrant, to the following Homebrew commands:
+`brew update
+brew install mysql
+brew install clamav`
+I attempt bundle install for a second time and it still failed.  After some googling I came across this fix:
+`brew install openssl
+bundle config build.clamav --with-opt-include=/usr/local/Cellar/openssl/1.0.2h_1/include`
+My third attempt at bundle install was successful and rest is history...
+
 
