@@ -1,4 +1,6 @@
-These are the steps I took to setup a heliotrope development environment on a MacBook Pro (Retina, 13-inch, Early 2015) running OS X El Capitan (Version 10.11.6) in August of 2016.  This guide assumes you have Admin privileges on your MacBook Pro and no development tools installed.  For detail instructions on how to setup each individual tool I'll refer you to [Sourabh Bajaj](http://sourabhbajaj.com/) who wrote an excellent open source book [Mac OS X Setup Guide](http://sourabhbajaj.com/mac-setup/) that gives step by step instructions on setting up a developer environment on Mac OS.
+These are the steps I took to setup a heliotrope development environment on a MacBook Pro (Retina, 13-inch, Early 2015) running OS X El Capitan (Version 10.11.6) in August of 2016.    
+   
+This guide assumes you have Admin privileges on your MacBook Pro and no development tools installed.  For detail instructions on how to setup each individual tool I'll refer you to [Sourabh Bajaj](http://sourabhbajaj.com/) who wrote an excellent open source book [Mac OS X Setup Guide](http://sourabhbajaj.com/mac-setup/) that gives step by step instructions on setting up a developer environment on Mac OS.
 
 _Disclaimer: There are more ways than one to skin a cat, so are there more ways than one to setting up your development environment.  I have no interest in promoting one tool over another these are simply the tools I chose and the steps I took.  Feel free to substitute equivalent tools of your choice as you deem necessary._
 
@@ -41,7 +43,7 @@ $ gem install bundler
 [Sourabh](http://sourabhbajaj.com/mac-setup/Ruby/README.html) installs a few other things as well, including rails.
 ***
 #[[Heliotrope|Home]]
-Then I followed the instructions in the Heliotrope [README.md](https://github.com/mlibrary/heliotrope/blob/master/README.md) which failed during the bundle install step.
+I followed the instructions in the Heliotrope [README.md](https://github.com/mlibrary/heliotrope/blob/master/README.md) which failed on the bundle install step.
 I then manually translated the steps inside of [bootstrap.sh](https://github.com/mlibrary/heliotrope/blob/master/bootstrap.sh), ignoring the cd /vagrant, to the following Homebrew commands:
 ```
 $ brew update
@@ -53,6 +55,10 @@ I attempt a bundle install for a second time and it still failed.  After some go
 $ brew install openssl
 $ bundle config build.clamav --with-opt-include=/usr/local/Cellar/openssl/1.0.2h_1/include
 ```
-My third attempt at bundle install was successful and rest, as they say, is history...
+My third attempt at bundle install
+```
+$ bundle install
+```
+was successful and rest, as they say, is history...
 
 
