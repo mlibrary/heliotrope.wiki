@@ -5,16 +5,17 @@ These are the steps I took to setup a heliotrope development environment on a Ma
 3. [Homebrew](#Homebrew) 
 4. [jenv](#jenv)
 5. [rbenv](#rbenv) 
-6. [bundler](#bundler)
+6. [bundler](#bundler)  
+
 ***
-# X-Code
+#X-Code
 ***
-# Git
+#Git
 ***
-# Homebrew
+#Homebrew
 ***
-# jenv
+#jenv
 ***
-# rbenv
+#rbenv
 ***
-# bundler
+#bundler
