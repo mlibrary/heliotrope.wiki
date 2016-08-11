@@ -50,7 +50,7 @@ $ brew update
 $ brew install mysql
 $ brew install clamav
 ```
-I attempted a bundle install for a second time and it still failed.  After some googling I came across this <http://bundler.io/v1.12/man/bundle-config.1.html> which I translate to:
+I attempted a bundle install for a second time and it still failed.  After some googling I came across this <http://patshaughnessy.net/2011/10/31/dont-be-terrified-of-building-native-extensions> and this <http://bundler.io/v1.12/man/bundle-config.1.html> which I translate to:
 ```
 $ brew install openssl
 $ bundle config build.clamav --with-opt-include=/usr/local/Cellar/openssl/1.0.2h_1/include
