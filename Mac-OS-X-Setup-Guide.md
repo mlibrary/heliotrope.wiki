@@ -32,7 +32,7 @@ $ rbenv install -l
 # install a Ruby version:
 $ rbenv install <ruby-version>
 ```   
-After making the newly installed ruby my active ruby I installed the bundle gem.
+After making the newly installed ruby my active ruby I installed the bundler gem.
 ```
 # set active ruby version:
 $ rbenv global <ruby-version>
