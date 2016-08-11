@@ -8,47 +8,51 @@ _Note: You could install [Homebrew](http://brew.sh/) (or [MacPorts](https://www.
 I already had X-Code installed but in the past I've installed from the App Store.  [Sourabh](http://sourabhbajaj.com/mac-setup/Xcode/README.html) installs X-Code from the command line then immediately installs the X-Code command line tools.
 ***
 #[Git](https://git-scm.com/)
-When I attempted to use Git for the first time from the command line I was walked through installing the X-Code command line tools which include Git.  [Sourabh](http://sourabhbajaj.com/mac-setup/Xcode/README.html) uses Homebrew to install Git. 
+When I attempted to use Git for the first time from the command line I was walked through installing the X-Code command line tools which includes Git.  [Sourabh](http://sourabhbajaj.com/mac-setup/Xcode/README.html) uses Homebrew to install Git. 
 ***
 #[Homebrew](http://brew.sh/)
 To install Homebrew I just cut and pasted the command as per instructions on the [website](http://brew.sh/).  [Sourabh](http://sourabhbajaj.com/mac-setup/Homebrew/README.html) seems to have done the same thing. 
 ***
 #[Java](https://www.java.com/en/)
-The first thing I did was install [jenv](http://www.jenv.be/) using Homebrew which is a lot like [rbenv](http://rbenv.org/).  Once jenv was installed I used the `jenv add` command to get the latest version of Java from Oracle.  [Sourabh](http://sourabhbajaj.com/mac-setup/Java/README.html) directly installs Java from Oracle.
+The first thing I did was install [jenv](http://www.jenv.be/) using Homebrew which is a lot like [rbenv](http://rbenv.org/).  Once jenv was installed I used the ` $ jenv add ` command to get the latest version of Java from Oracle.  [Sourabh](http://sourabhbajaj.com/mac-setup/Java/README.html) directly installs Java from Oracle.
 ***
 #[Ruby](https://www.ruby-lang.org/en/)
-The first thing I did was install [rbenv](http://rbenv.org/) using Homebrew   
-    `
-    $ brew update
-    $ brew install rbenv
-    `
-Then I added ruby-build to rbenv and installed a version of ruby.
-    `
-    # list all available versions:
-    $ rbenv install -l
+The first thing I did was install [rbenv](http://rbenv.org/) using Homebrew.
+```
+$ brew update
+$ brew install rbenv ruby-build rbenv-default-gems
+```
+Then I installed a version of ruby using rbenv.
+```
+# list all available versions:
+$ rbenv install -l
 
-    # install a Ruby version:
-    $ rbenv install <ruby-version>
-    `
+# install a Ruby version:
+$ rbenv install <ruby-version>
+```   
 After making the newly installed ruby my active ruby I installed the bundle gem.
-    `
-    $ gem install bundler
-    `
- [Sourabh](http://sourabhbajaj.com/mac-setup/Ruby/README.html) installs a few other things as well, including rails.
+```
+# set active ruby version:
+$ rbenv global <ruby-version>
+
+# install bundler gem:
+$ gem install bundler
+```
+[Sourabh](http://sourabhbajaj.com/mac-setup/Ruby/README.html) installs a few other things as well, including rails.
 ***
 #[[Heliotrope|Home]]
 Then I followed the instructions in the Heliotrope [README.md](https://github.com/mlibrary/heliotrope/blob/master/README.md) which failed during the bundle install step.
 I then manually translated the steps inside of [bootstrap.sh](https://github.com/mlibrary/heliotrope/blob/master/bootstrap.sh), ignoring the cd /vagrant, to the following Homebrew commands:
-    `
-    $ brew update
-    $ brew install mysql
-    $ brew install clamav
-    `
+```
+$ brew update
+$ brew install mysql
+$ brew install clamav
+```
 I attempt a bundle install for a second time and it still failed.  After some googling I came across this fix:
-    `
-    $ brew install openssl
-    $ bundle config build.clamav --with-opt-include=/usr/local/Cellar/openssl/1.0.2h_1/include
-    `
+```
+$ brew install openssl
+$ bundle config build.clamav --with-opt-include=/usr/local/Cellar/openssl/1.0.2h_1/include
+```
 My third attempt at bundle install was successful and rest, as they say, is history...
 
 
