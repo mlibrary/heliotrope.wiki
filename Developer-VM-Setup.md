@@ -13,7 +13,7 @@ In development mode, heliotrope uses solr_wrapper and fcrepo_wrapper to install 
 
 1. Install Vagrant & VirtualBox following the instructions on their websites.
 2. Open a terminal window and clone the project repo  
-    `git clone https://github.com/curationexperts/heliotrope.git`
+    `git clone https://github.com/mlibrary/heliotrope.git`
 3. Change directory to the project directory  
     `cd heliotrope`
 4. Configure Vagrant memory and cpu allocation: the provided Vagrantfile allocates 1792MB and 2 CPU to the VM, which should be enough for our purposes (see notes below).
