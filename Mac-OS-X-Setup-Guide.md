@@ -60,5 +60,3 @@ My third attempt at
 $ bundle install
 ```
 was successful and the rest, as they say, is history...
-
--[Greg](http://orcid.org/0000-0002-5631-1532)
