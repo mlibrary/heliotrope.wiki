@@ -5,7 +5,9 @@ As we work to build a publishing platform using Hydra, this wiki is a place for 
 * [[Contributing|Contributing]]
 * [[Deploying the App|Deploying-the-App]]
 * [[Developer Notes|Developer-Notes]]
-* [[Developer VM Setup|Developer-VM-Setup]]
+* [[Developer Guides|Developer-Guides]]
+    * [[Developer VM Setup|Developer-VM-Setup]]
+    * [[Mac OS X Setup Guide|Mac-OS-X-Setup-Guide]]
 * [[Import records from CSV|Import-records-from-CSV-files]]
 * [[Metadata Fields|Metadata-Fields]]
 
