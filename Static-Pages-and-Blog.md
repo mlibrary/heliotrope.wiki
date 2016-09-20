@@ -1,0 +1,3 @@
+The fulcrum.org project maintains static, informational web pages and a blog to promote the project to new users and clients. To manage these pages and the blog easily inside our rails application, we use [Jekyll static site generator](http://jekyllrb.com/) to build the static pages. While [Jekyll is very well documented](http://jekyllrb.com/docs/home/), in order to make Jekyll to work inside a rails application like Heliotrope, we've made a few changes to the standard Jekyll setup. The documentation below discusses where things live and how to make changes to the static web pages of fulcrum.org.
+
+## Where things live
