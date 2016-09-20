@@ -6,10 +6,12 @@ The fulcrum.org project maintains static, informational web pages and a blog to 
 ├── Gemfile             # uses 'jekyll' gem
 ├── config
 │   ├── jekyll.yml      # configuration file for jekyll
-├── fulcrum             # the source for static pages, make changes here  
+├── fulcrum             # the source for static pages, make changes here
+│   ├── _posts          # where blog posts go, authored in markdown
+│   │   └── 2016-06-30-year-one-report.markdown # a blog post!
 ├── lib
 │   ├── tasks
-│   │   ├── jekyll.rake # run be rake jekyll:build to auto-regenerate static pages while working
+│   │   ├── jekyll.rake # run jekyll:build to auto regenerate site while working
 ├── public              # the destination, where jekyll builds the static pages
 ```
 
