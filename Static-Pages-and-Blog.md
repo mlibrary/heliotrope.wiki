@@ -56,4 +56,4 @@ After the app is updated, it will remotely run the following rake task within th
 
 `bundle exec rake jekyll:deploy`
 
-and build the site into the `./public` directory. If you were deploying to heliotrope-staging, the static pages would be built into `/hydra-dev/heliotrope-staging/public/`.
+and build the site into the `./public` directory. If you were deploying to heliotrope-staging, the static pages would be built into `/hydra-dev/heliotrope-staging/public/`. Just like when you ran the `jekyll::build` task locally, if you Jekyll has any problems building the site during deployment, you'll see errors in the console. However, you should rarely run into this problem if you followed the steps above and already tested running the rake task locally.
