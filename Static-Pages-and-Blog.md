@@ -15,3 +15,8 @@ The fulcrum.org project maintains static, informational web pages and a blog to 
 ├── public              # the destination, where jekyll builds the static pages
 ```
 
+## Updating static pages
+
+## Adding a blog post
+
+## Static page deployment
