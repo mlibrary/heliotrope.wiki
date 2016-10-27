@@ -1,2 +1,2 @@
-[[Deadlines|The-Way-Deadlines]]
-[[Estimations|The-Way-Estimations]]
+* [[Deadlines|The-Way-Deadlines]]
+* [[Estimations|The-Way-Estimations]]
