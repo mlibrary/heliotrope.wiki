@@ -10,6 +10,6 @@ Given no deadlines the finite series 1, 2, 3, 5, 8, 13, 20, 40, 100 provided by 
    
 The current proposal is to a lot each resource 40 story points for the current sprint.  Each resource estimates each card with story points.  That is to say if a resource thinks a story card will take half a sprint they assign it 20 story points.  A story card that can't be completed in a sprint is assigned 100 story points.  Any card assign 100 story points is reevaluated for either clarity or is broke down in to more story cards. At the end of sprint planning each resource should be holding a hand of story cards that approximately sums up to 40 points.  These story point estimates are then recored on the waffle.io card.  
    
-This scheme also handles partial resources by simply adjusting the initial number of a lotted story points. For example if a resource is only available for a quarter of the sprint it would be initially a lotted 10 story points.
+This scheme also handles partial resources by simply adjusting the number of a lotted story points. For example if a resource is only available for a quarter of the sprint it would be a lotted 10 story points for the sprint.
 
 When a story card is completed during the sprint the resources updates the waffle.io card with the actually number of story points (the portion of the sprint used times 40 rounded up to the nearest Fibonacci _like_ number).
