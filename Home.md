@@ -10,5 +10,6 @@ As we work to build a publishing platform using Hydra, this wiki is a place for 
     * [[Mac OS X Setup Guide|Mac-OS-X-Setup-Guide]]
 * [[Import records from CSV|Import-records-from-CSV-files]]
 * [[Metadata Fields|Metadata-Fields]]
-* [[Static Pages and Blog|Static-Pages-and-Blog]]
+* [[Static Pages and Blog|Static-Pages-and-Blog]]  
+* [[The Way|The-Way]]
 
