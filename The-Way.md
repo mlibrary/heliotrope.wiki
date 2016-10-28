@@ -12,4 +12,4 @@ The current proposal is to a lot each resource 40 story points for the current s
    
 This scheme also handles partial resources by simply adjusting the initial number of a lotted story points. For example if a resource is only available for a quarter of the sprint it would be initially a lotted 10 story points.
 
-When a story card is completed the resources updates the waffle.io card with the actually number of story points e.g. the portion of sprint used to complete the card, a number between 0 and 1, times 40 rounded up to the nearest Fibonacci _like_ number.
+When a story card is completed during the sprint the resources updates the waffle.io card with the actually number of story points (the portion of the sprint used times 40 rounded up to the nearest Fibonacci _like_ number).
