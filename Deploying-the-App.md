@@ -33,5 +33,5 @@ https://heliotrope-staging.hydra.lib.umich.edu/
 
 https://heliotrope-preview.hydra.lib.umich.edu/ (accessible from off-campus)
 
-https://www.fulcrums.org
+https://www.fulcrum.org
 
