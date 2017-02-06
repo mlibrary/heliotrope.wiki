@@ -21,7 +21,7 @@ sudo redis-server /etc/redis/redis.conf
 
 To start workers (3 in the example below) to run the jobs:
 ```
-COUNT=3 QUEUE=* VERBOSE=1 rake resque:work
+COUNT=3 QUEUE=* VERBOSE=1 bundle exec rake resque:work
 ```
 
 ## Viewing background jobs
