@@ -19,9 +19,9 @@ redis-server /usr/local/etc/redis.conf
 sudo redis-server /etc/redis/redis.conf
 ```
 
-To start worker(s) to run the jobs:
+To start workers (3 in the example below) to run the jobs:
 ```
-QUEUE=* VERBOSE=1 rake resque:work
+COUNT=3 QUEUE=* VERBOSE=1 rake resque:work
 ```
 
 ## Viewing background jobs
