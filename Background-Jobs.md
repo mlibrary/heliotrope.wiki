@@ -19,10 +19,15 @@ redis-server /usr/local/etc/redis.conf
 sudo redis-server /etc/redis/redis.conf
 ```
 
-To start workers(s) to run the jobs:
+To start workers(s) to run the jobs (one worker per terminal window:
 ```
 QUEUE=* VERBOSE=1 bundle exec rake resque:work
 ```
+OR you can use Resque pool to bring up a pool of workers in a daemonized way. The queue and worker count are pulled from `config/resque-pool.yml`
+```
+RUN_AT_EXIT_HOOKS=true TERM_CHILD=1 VERBOSE=1 bundle exec resque-pool --daemon --environment development start
+```
+The first two added variables help with clean up when forked workers are killed, the third adds verbosity which can help you find problems in dev.
 
 ## Viewing background jobs
 
