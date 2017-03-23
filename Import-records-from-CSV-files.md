@@ -23,10 +23,16 @@ bundle exec script/import --help
 bundle exec script/import -d /path/to/directory -p michigan -v public
 ```
 
+If you want to "reimport" files to a monograph that already exists, pass the monograph's NOID using the -m option like this:
+```bash
+bundle exec script/import -d /path/to/csv_and_files_dir/ -m 9593tv67p
+```
+
+
 ### Development options
 
 There are a couple of options which can help when importing iteratively:  
 1. test mode (add -t to the command) ensures that the slow process of actually creating objects never happens.   This is useful for checking that actual file names match the template and, of course, verifying the metadata itself.  
 2. overwrite the monograph name by adding, e.g.:  
--m "Import test 07/25 HD"  
+-n "Import test 07/25 HD"  
 ... to the command. Note that the monograph row in the template is still expected at this time.  
