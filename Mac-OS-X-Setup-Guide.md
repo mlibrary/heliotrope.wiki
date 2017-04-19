@@ -55,6 +55,10 @@ I attempted a bundle install for a second time and it still failed.  After some 
 $ brew install openssl
 $ bundle config build.clamav --with-opt-include=/usr/local/Cellar/openssl/1.0.2h_1/include
 ```
+_(Moses notes: I had a similar issue and solved it with a slightly different incantation due to different Homebrew setup or version:)_
+```
+bundle config build.clamav --with-opt-include=/usr/local/opt/openssl/include/ --with-clamav-include=/usr/local/include/
+```
 My third attempt at
 ```
 $ bundle install
