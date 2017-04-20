@@ -2,7 +2,7 @@ These are the steps I took to setup a heliotrope development environment on a Ma
    
 This guide assumes you have Admin privileges on your MacBook Pro and no development tools installed.  For detail instructions on how to setup each individual tool I'll refer you to [Sourabh Bajaj](http://sourabhbajaj.com/) who wrote an excellent open source book [Mac OS X Setup Guide](http://sourabhbajaj.com/mac-setup/) that gives step by step instructions on setting up a developer environment on Mac OS.
 
-_Disclaimer: There are more ways than one to skin a cat, so are there more ways than one to setup your development environment.  I have no interest in promoting one tool over another these are simply the tools I chose and the steps I took.  Feel free to substitute equivalent tools of your choice as you deem necessary._
+_Disclaimer: There are more ways than one to skin a cat, so are there more ways than one to setup your development environment?  I have no interest in promoting one tool over another these are simply the tools I chose and the steps I took.  Feel free to substitute equivalent tools of your choice as you deem necessary._
 
 _Note: You could install [Homebrew](http://brew.sh/) (or [MacPorts](https://www.macports.org/)) first and then use it to install everything else to manage multiple versions of all your tools!_
 ***
