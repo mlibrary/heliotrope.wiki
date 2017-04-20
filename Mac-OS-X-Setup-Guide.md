@@ -6,19 +6,19 @@ _Disclaimer: There are more ways than one to skin a cat, so are there more ways 
 
 _Note: You could install [Homebrew](http://brew.sh/) (or [MacPorts](https://www.macports.org/)) first and then use it to install everything else to manage multiple versions of all your tools!_
 ***
-#[X-Code](https://developer.apple.com/xcode/)
+# [X-Code](https://developer.apple.com/xcode/)
 I already had X-Code installed but in the past I've installed from the App Store.  [Sourabh](http://sourabhbajaj.com/mac-setup/Xcode/README.html) installs X-Code from the command line then immediately installs the X-Code command line tools.
 ***
-#[Git](https://git-scm.com/)
+# [Git](https://git-scm.com/)
 When I attempted to use Git for the first time from the command line I was walked through installing the X-Code command line tools which includes Git.  [Sourabh](http://sourabhbajaj.com/mac-setup/Xcode/README.html) uses Homebrew to install Git. 
 ***
-#[Homebrew](http://brew.sh/)
+# [Homebrew](http://brew.sh/)
 To install Homebrew I just cut and pasted the command as per instructions on the [website](http://brew.sh/).  [Sourabh](http://sourabhbajaj.com/mac-setup/Homebrew/README.html) seems to have done the same thing. 
 ***
-#[Java](https://www.java.com/en/)
+# [Java](https://www.java.com/en/)
 The first thing I did was install [jenv](http://www.jenv.be/) using Homebrew which is a lot like [rbenv](http://rbenv.org/).  Once jenv was installed I used the ` $ jenv add ` command to get the latest version of Java from Oracle.  [Sourabh](http://sourabhbajaj.com/mac-setup/Java/README.html) directly installs Java from Oracle.
 ***
-#[Ruby](https://www.ruby-lang.org/en/)
+# [Ruby](https://www.ruby-lang.org/en/)
 The first thing I did was install [rbenv](http://rbenv.org/) using Homebrew.
 ```
 $ brew update
@@ -42,7 +42,7 @@ $ gem install bundler
 ```
 [Sourabh](http://sourabhbajaj.com/mac-setup/Ruby/README.html) installs a few other things as well, including rails.
 ***
-#[[Heliotrope|Home]]
+# [[Heliotrope|Home]]
 I followed the instructions in the Heliotrope [README.md](https://github.com/mlibrary/heliotrope/blob/master/README.md) which failed on the bundle install step.
 I then manually translated the steps inside of [bootstrap.sh](https://github.com/mlibrary/heliotrope/blob/master/bootstrap.sh), ignoring the cd /vagrant, to the following Homebrew commands:
 ```
