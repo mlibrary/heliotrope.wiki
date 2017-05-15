@@ -2,7 +2,7 @@ Heliotrope uses Resque to process background jobs, such as characterizing files 
 
 ## How to install Redis
 
-If you are using a mac, you can use homebrew to install redis:
+If you are using a Mac, you can use Homebrew to install redis:
 ```
 brew install redis
 ```
@@ -17,6 +17,8 @@ To start the redis server:
 redis-server /usr/local/etc/redis.conf
 # (or on ubuntu)
 sudo redis-server /etc/redis/redis.conf
+# (or on a Mac with Homebrew, to auto-start on login)
+brew services start redis
 ```
 
 To start workers(s) to run the jobs (one worker per terminal window:
@@ -56,3 +58,4 @@ Download FITS and put it where Heliotrope expects it, `/usr/local/bin/fits.sh`.
 To this:
 
         . "/path/to/your/fits-env.sh"
+4. Homebrew on Mac is an alternative to the preceding
