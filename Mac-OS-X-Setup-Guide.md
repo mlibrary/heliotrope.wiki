@@ -6,11 +6,11 @@ _Disclaimer: There are more ways than one to skin a cat, so are there more ways 
 
 _Note: You could install [Homebrew](http://brew.sh/) (or [MacPorts](https://www.macports.org/)) first and then use it to install everything else to manage multiple versions of all your tools!_
 ***
-# [X-Code](https://developer.apple.com/xcode/)
-I already had X-Code installed but in the past I've installed from the App Store.  [Sourabh](http://sourabhbajaj.com/mac-setup/Xcode/README.html) installs X-Code from the command line then immediately installs the X-Code command line tools.
+# [Xcode](https://developer.apple.com/xcode/)
+I already had Xcode installed but in the past I've installed from the App Store.  [Sourabh](http://sourabhbajaj.com/mac-setup/Xcode/README.html) installs Xcode from the command line then immediately installs the Xcode command line tools.
 ***
 # [Git](https://git-scm.com/)
-When I attempted to use Git for the first time from the command line I was walked through installing the X-Code command line tools which includes Git.  [Sourabh](http://sourabhbajaj.com/mac-setup/Xcode/README.html) uses Homebrew to install Git. 
+When I attempted to use Git for the first time from the command line I was walked through installing the Xcode command line tools which includes Git.  [Sourabh](http://sourabhbajaj.com/mac-setup/Xcode/README.html) uses Homebrew to install Git. 
 ***
 # [Homebrew](http://brew.sh/)
 To install Homebrew I just cut and pasted the command as per instructions on the [website](http://brew.sh/).  [Sourabh](http://sourabhbajaj.com/mac-setup/Homebrew/README.html) seems to have done the same thing. 
