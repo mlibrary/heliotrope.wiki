@@ -1,4 +1,4 @@
-As we work to build a publishing platform using Hydra, this wiki is a place for developer notes, documentation, and other useful information related to the Fulcrum project.
+As we work to build a publishing platform using Samvera, this wiki is a place for developer notes, documentation, and other useful information related to the Fulcrum project.
 
 ## Table of Contents
 * [[Background Jobs (Resque and Redis)|Background-Jobs]]
