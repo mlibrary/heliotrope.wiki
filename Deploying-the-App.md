@@ -1,6 +1,6 @@
 ## Deploy application to UM Environments with Capistrano
 ### Capistrano Overview
-With Capistrano, the code is deployed to `/hydra-dev/heliotrope-$TARGET` (or another directory as defined by the `:deploy_to` setting such as `/hydra` in production). Within that directory the file `revisions.log` shows the GitHub commit version and the deployer. The working code is defined by the symlink `current`, which points to a timestamped subdirectory of the `releases` directory. Config files containing passwords, log files, and other files and directories that should not update with every code change are stored in the `shared` directory and defined as `:linked_files` and `:linked_dirs`.
+With [Capistrano](http://capistranorb.com/), the code is deployed to `/hydra-dev/heliotrope-$TARGET` (or another directory as defined by the `:deploy_to` setting such as `/hydra` in production). Within that directory the file `revisions.log` shows the GitHub commit version and the deployer. The working code is defined by the symlink `current`, which points to a timestamped subdirectory of the `releases` directory. Config files containing passwords, log files, and other files and directories that should not update with every code change are stored in the `shared` directory and defined as `:linked_files` and `:linked_dirs`.
 
 ### Deploy to UM
 
