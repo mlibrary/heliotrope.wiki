@@ -8,6 +8,7 @@ As we work to build a publishing platform using Samvera, this wiki is a place fo
 * [[Developer Guides|Developer-Guides]]
     * [[Developer VM Setup|Developer-VM-Setup]]
     * [[Mac OS X Setup Guide|Mac-OS-X-Setup-Guide]]
+    * [[Install MySQL on OS X El Capitan|Install-MySQL-on-OS-X-El-Capitan]]
 * [[EPUB Reader|EPUB-Reader]]
 * [[Import records from CSV|Import-records-from-CSV-files]]
 * [[Metadata Fields|Metadata-Fields]]
