@@ -79,3 +79,7 @@ Or, if you don't want/need a background service you can just run:
   mysql.server start
 ==> Summary
 ```
+brew services start mysql
+```
+$ brew services start mysql
+```
