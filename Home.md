@@ -10,6 +10,7 @@ As we work to build a publishing platform using Samvera, this wiki is a place fo
     * [[Mac OS X Setup Guide|Mac-OS-X-Setup-Guide]]
     * [[Install MySQL on OS X El Capitan|Install-MySQL-on-OS-X-El-Capitan]]
 * [[EPUB Reader|EPUB-Reader]]
+* [[Fulcrum Edition 1.0 Spec|Fulcrum-Edition-1.0-Specification]]
 * [[Import records from CSV|Import-records-from-CSV-files]]
 * [[Metadata Fields|Metadata-Fields]]
 * [[Static Pages and Blog|Static-Pages-and-Blog]]  
