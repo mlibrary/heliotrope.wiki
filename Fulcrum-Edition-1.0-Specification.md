@@ -10,9 +10,9 @@ and referenced from these `.xhtml` files. For example:
 │   ├── com.apple.ibooks.display-options.xml
 │   └── container.xml
 ├── OEBPS
-│   ├── 00_Nav.xhtml                        ## Chapter files are at the root of OEBPS, not nested into sub-folders
-│   ├── 01_Cover.xhtml
-│   ├── 02_Halftitle.xhtml
+│   ├── 00_Nav.xhtml                        ## Chapter files are at the root
+│   ├── 01_Cover.xhtml                      ## of the OEBPS folder, not
+│   ├── 02_Halftitle.xhtml                  ## nested into sub-folders.
 │   ├── 03_Title01.xhtml
 │   ├── 04_Copyright01.xhtml
 │   ├── 05_Dedication.xhtml
