@@ -1,8 +1,7 @@
 This document defines a specification for EPUBs ingested, stored, and presented in Fulcrum, referred to as the Fulcrum Edition of an EPUB. The spec builds upon the [EPUB 3.1 specification](http://www.idpf.org/epub/31/spec/epub-spec.html), adding detailed examples, best practices, and notes to ensure optimum presentation and rendering of an EPUB in Fulcrum's EPUB Reader.
 
 ## EPUB Folder Structure
-To ensure chapters (links and titles) are accessible to multiple EPUB Reader widgets, it is recommended that chapter `.xhtml` files are placed within the root of the `OEBPS` folder. Other folders, such as `fonts` or `styles` can be nested to 
-and referenced from these `.xhtml` files. For example:
+To ensure chapters (links and titles) are accessible to multiple EPUB Reader widgets, it is recommended that chapter `.xhtml` files are placed within the root of the `OEBPS` folder. Other sub-folders, such as `fonts`, `images`, or `styles` can be nested within the `OEBPS` folder and referenced from the root level `.xhtml` files. For example:
 
 ```
 .
