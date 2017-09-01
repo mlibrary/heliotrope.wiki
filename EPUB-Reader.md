@@ -3,19 +3,5 @@ To display EPUBs in a web browser, heliotrope includes [cozy-sun-bear](https://g
 ## Formatting EPUBs for Optimum Display
 See the [Fulcrum Edition specification](https://github.com/mlibrary/heliotrope/wiki/Fulcrum-Edition-1.0-Specification) for EPUBs to learn how to markup and structure your EPUB file.
 
-## Changing the Mime Type of EPUB file
-Some EPUBs uploaded have a Mime Type of `application/zip`, causing heliotrope to not recognize the file as an EPUB. A temporary fix is to manually change the recorded Mime Type of the uploaded file in the rails console. After firing up a rails console, do the following:
-
-```
-// set fileset id of the EPUB file
-f = FileSet.find('4b29b6139')
-f.original_file.mime_type = "application/epub+zip"
-f.original_file.save!
-f.save!
-// re-index monograph id
-Monograph.find('x633f129g').update_index // monograph id
-```
-
-
 
 
