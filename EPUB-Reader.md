@@ -3,5 +3,7 @@ To display EPUBs in a web browser, heliotrope includes [cozy-sun-bear](https://g
 ## Formatting EPUBs for Optimum Display
 See the [Fulcrum Edition specification](https://github.com/mlibrary/heliotrope/wiki/Fulcrum-Edition-1.0-Specification) for EPUBs to learn how to markup and structure your EPUB file.
 
+## Content Fragment Identifier
+[Ugh! EPUB CFIs...](https://github.com/mlibrary/cozy-sun-bear/wiki/Ugh!-EPUB-CFIs...)
 
 
