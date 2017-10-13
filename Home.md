@@ -8,6 +8,7 @@ As we work to build a publishing platform using Samvera, this wiki is a place fo
     * [[Developer VM Setup|Developer-VM-Setup]]
     * [[Mac OS X Setup Guide|Mac-OS-X-Setup-Guide]]
     * [[Install MySQL on OS X El Capitan|Install-MySQL-on-OS-X-El-Capitan]]
+    * [[Hydra Derivatives|Hydra-Derivatives]]
 * [[Developer Notes|Developer-Notes]]
 * [[EPUB Reader|EPUB-Reader]]
 * [[Fulcrum Edition 1.0 Spec|Fulcrum-Edition-1.0-Specification]]
