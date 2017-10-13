@@ -11,7 +11,7 @@ If `identify` cannot anayze PDFs then no thumbnail will be produced for a PDF fi
 
 In my macOS dev space, I found that I had to install GhostScript and then reinstall ImageMagick with GhostScript enabled to get Hydra Derivatives to make thumbnails for PDF files.
 
-This assumes you've been using Homebrew as mentioned in the [macOS Setup Guide](Mac-OS-X-Setup-Guide.md), and that you've already installed ImageMagick. If not, then I guess just `install` rather than `reinstall`.
+This assumes you've been using Homebrew as mentioned in the [macOS Setup Guide](Mac-OS-X-Setup-Guide), and that you've already installed ImageMagick. If not, then I guess just `install` rather than `reinstall`.
 
 ```
 brew install ghostscript
