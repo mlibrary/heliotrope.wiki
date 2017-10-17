@@ -2,6 +2,9 @@
 
 * On the same server where your Rails app is running, create a directory to put your CSV and supporting files into.  You will pass this directory to the import script, and it will parse all the CSV files it finds within that directory.  For supporting files, such as images or audio files, you can organize them into sub-directories if you wish, but it's not necessary.
 
+* Give user and group read/write/sticky on files.
+`chmod -R ug+rws directory`
+
 * Change directories to the Rails root directory
 
 * Keep in mind that if you are running these commands in a production environment, you will need to add `RAILS_ENV=production` to the beginning of each of the following commands.
