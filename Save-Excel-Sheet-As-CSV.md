@@ -1,3 +1,4 @@
+Excel Save As CSV 
 1. Open the Excel workbook in Excel
 1. Make the sheet you want to save in CSV format the active worksheet
 1. Under the File menu select Save As...
@@ -9,5 +10,10 @@
 1. Enter the VIM command :set nobomb to have VIM remove the hidden <0xEF,0xBB,0xBF> at the start of the file
 1. Enter the VIM command :wq to save the file and quit
 
+Hex Verification
+1. Open the CSV file in VIM
+2. Enter the VIM command :%!xxd to enter hexadecimal mode
+3. Search for the hidden <0xEF,0xBB,0xBF> via /efbb bf
+4. Enter the VIM command :%!xxd -r to exit hexadecimal mode
  
 
