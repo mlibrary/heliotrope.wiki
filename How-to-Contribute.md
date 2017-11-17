@@ -4,7 +4,7 @@ There are a few guidelines that we need contributors to follow so that we can ha
 As a part of The Samvera Community ecosystem, we are dedicated to providing a welcoming and positive experience for all its members, whether they are at a formal gathering, in a social setting, or taking part in activities online. Please see the [Samvera Community Code of Conduct](https://wiki.duraspace.org/display/samvera/Code+of+Conduct) for more information.
 
 ## Developers
-If you'd like to help the development effort and you're not sure where to get started, we encourage you to send an e-mail to our developers list or take a look at our open issues. There are other ways to help, too.
+If you'd like to help the development effort and you're not sure where to get started, we encourage you to send an e-mail to our developers list or [take a look at our open issues](https://github.com/mlibrary/heliotrope/issues). There are other ways to help, too.
 
 * The Hyrax user interface is translated into a number of languages, and many of these translations come from Google Translate. The additional features in Heliotrope have not yet been translated. If you are a native or fluent speaker of a non-English language, your help improving and adding to these translations are most welcome.
 * Contribute a user story.
