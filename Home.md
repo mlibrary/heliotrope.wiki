@@ -2,7 +2,7 @@ As we work to build a publishing platform using Samvera, this wiki is a place fo
 
 ## Table of Contents
 * [[Background Jobs (Resque and Redis)|Background-Jobs]]
-* [[Contributing|Contributing]]
+* [[How to Contribute|How-to-Contribute]]
 * [[Deploying the App|Deploying-the-App]]
 * [[Developer Guides|Developer-Guides]]
     * [[Developer VM Setup|Developer-VM-Setup]]
