@@ -20,15 +20,15 @@ bundle exec rake press:list
 bundle exec script/import --help
 ```
 
-* Run the import script, giving it the path to the directory where your CSV files are located, the subdomain of the Press, (and optionally, the visibility that the imported records will have).
+* Run the import script, giving it the path to the directory where your CSV files are located, the subdomain of the Press, your user name (and optionally, the visibility that the imported records will have).
 
 ```bash
-bundle exec script/import -d /path/to/directory -p michigan -v public
+bundle exec script/import -d /path/to/directory -p michigan -u me@here.edu -v public
 ```
 
 If you want to "reimport" files to a monograph that already exists, pass the monograph's NOID using the -m option like this:
 ```bash
-bundle exec script/import -d /path/to/csv_and_files_dir/ -m 9593tv67p
+bundle exec script/import -d /path/to/csv_and_files_dir/  -u me@here.edu -m 9593tv67p
 ```
 
 
