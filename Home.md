@@ -15,6 +15,7 @@ As we work to build a publishing platform using Samvera, this wiki is a place fo
 * [[Import records from CSV|Import-records-from-CSV-files]]
     * [[How to save an Excel sheet in CSV format|Save-Excel-Sheet-As-CSV]]
 * [[Metadata Fields|Metadata-Fields]]
+* [[Rake Tasks|Rake-Tasks]]
 * [[Static Pages and Blog|Static-Pages-and-Blog]]  
 * [[The Way|The-Way]]
 
