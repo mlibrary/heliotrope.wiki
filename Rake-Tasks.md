@@ -12,7 +12,8 @@ rails heliotrope:clear_webgl_cache                    # clear webgl cache
 rails heliotrope:ga_cache                             # cache google analytics data
 rails heliotrope:monograph_urls[monograph_id]         # get file_set urls and file_set labels for a monograph
 rails heliotrope:output_upload_dates                  # print the upload_dates of all file_sets
-rails heliotrope:purge_epub_from_cache                # purge epub from cache / purge webgl from cache
+rails heliotrope:purge_epub_from_cache                # purge epub from cache
+rails heliotrope:purge_webgl_from_cache               # purge webgl from cache
 ...
 rails lib_spec                                        # Run spec in lib directory
 rails log:clear                                       # Truncates all/specified *.log files in log/ to zero bytes (specify which logs with LOGS=test,development)
