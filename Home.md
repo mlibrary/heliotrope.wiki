@@ -16,7 +16,6 @@ As we work to build a publishing platform using Samvera, this wiki is a place fo
 * [[Fulcrum Edition 1.0 Spec|Fulcrum-Edition-1.0-Specification]]
 * [[Import records from CSV|Import-records-from-CSV-files]]
     * [[How to save an Excel sheet in CSV format|Save-Excel-Sheet-As-CSV]]
-* [[Keycard Integration|Keycard-Integration]]
 * [[Metadata Fields|Metadata-Fields]]
 * [[Rake Tasks|Rake-Tasks]]
 * [[Static Pages and Blog|Static-Pages-and-Blog]]  
