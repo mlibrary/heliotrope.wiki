@@ -1,6 +1,7 @@
 As we work to build a publishing platform using Samvera, this wiki is a place for developer notes, documentation, and other useful information related to the Fulcrum project.
 
 ## Table of Contents
+* [[Authentication Integration|Authentication-Integration]]
 * [[Background Jobs (Resque and Redis)|Background-Jobs]]
 * [[Cosign Integration|Cosign-Integration]]
 * [[How to Contribute|How-to-Contribute]]
