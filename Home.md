@@ -2,8 +2,8 @@ As we work to build a publishing platform using Samvera, this wiki is a place fo
 
 ## Table of Contents
 * [[Authentication Integration|Authentication-Integration]]
+    * [[Cosign Integration|Cosign-Integration]]
 * [[Background Jobs (Resque and Redis)|Background-Jobs]]
-* [[Cosign Integration|Cosign-Integration]]
 * [[How to Contribute|How-to-Contribute]]
 * [[Deploying the App|Deploying-the-App]]
 * [[Developer Guides|Developer-Guides]]
