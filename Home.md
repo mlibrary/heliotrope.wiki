@@ -8,6 +8,7 @@ As we work to build a publishing platform using Samvera, this wiki is a place fo
 * [[How to Contribute|How-to-Contribute]]
 * [[Deploying the App|Deploying-the-App]]
 * [[Developer Guides|Developer-Guides]]
+    * [[Amazon Web Service Guide|Amazon-Web-Service-Guide]]
     * [[Developer VM Setup|Developer-VM-Setup]]
     * [[Mac OS X Setup Guide|Mac-OS-X-Setup-Guide]]
     * [[Install MySQL on OS X El Capitan|Install-MySQL-on-OS-X-El-Capitan]]
