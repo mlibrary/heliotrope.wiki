@@ -7,7 +7,6 @@ sudo dpkg --configure -a
 sudo -s -- <<EOF
 apt-get update
 DEBIAN_FRONTEND=noninteractive apt-get -y -o Dpkg::Options::="--force-confdef" -o Dpkg::Options::="--force-confold" upgrade
-apt-get dist-upgrade -y
 apt-get autoremove -y
 apt-get autoclean -y
 EOF
