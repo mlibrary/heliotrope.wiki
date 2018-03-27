@@ -10,7 +10,7 @@ update_upgrade_ubuntu() {
   echo Updating and Upgrading Ubuntu...
   sudo dpkg --configure -a
   sudo apt-get update
-  sudo apt-get -y -o Dpkg::Options::="--force-confdef" -o Dpkg::Options::="--force-confold" upgrade
+  DEBIAN_FRONTEND=noninteractive sudo apt-get -y -o Dpkg::Options::="--force-confdef" -o Dpkg::Options::="--force-confold" upgrade
   sudo apt-get autoremove -y
   sudo apt-get autoclean -y
 }
@@ -40,8 +40,8 @@ setup_firewall() {
   ufw allow 3306
 }
 
-echo Exporting noninteractive mode...
-export DEBIAN_FRONTEND="noninteractive"
+# echo Exporting noninteractive mode...
+# export DEBIAN_FRONTEND="noninteractive"
 
 update_upgrade_ubuntu
 setup_debconf_utils
