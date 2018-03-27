@@ -1,3 +1,5 @@
+[Amazon Lightsail](https://lightsail.aws.amazon.com)
+
 Ubuntu-16_04-LTS, 512 MB RAM, 1 vCPU, 20 GB SSD, Ubuntu, Ohio, Zone A (us-east-2a)
 
 ```
@@ -19,14 +21,14 @@ setup_debconf_utils() {
 }
 
 setup_mysql() {
-  #echo Stopping MySQL...
-  #service mysql stop
+  # echo Stopping MySQL...
+  # service mysql stop
   echo Installing MySQL...
   sudo apt-get -y install mysql-server
-  #echo Securing installation...
-  #mysql_secure_installation
-  #echo Restarting MySQL...
-  #service mysql restart
+  # echo Securing installation...
+  # mysql_secure_installation
+  # echo Restarting MySQL...
+  # service mysql restart
 }
 
 setup_firewall() {
@@ -44,7 +46,7 @@ export DEBIAN_FRONTEND="noninteractive"
 update_upgrade_ubuntu
 setup_debconf_utils
 setup_mysql
-#setup_firewall
+# setup_firewall
 
 ```
 
