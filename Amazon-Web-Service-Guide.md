@@ -36,17 +36,16 @@ gem install bundler
 echo "---------------------------------------------------"
 echo "                Switch User Ubuntu                 "
 echo "---------------------------------------------------"
-su ubuntu
 echo "---------------------------------------------------"
 echo "                 Clone Heliotrope                  "
 echo "---------------------------------------------------"
-git clone https://github.com/mlibrary/heliotrope.git
+su ubuntu -c 'git clone https://github.com/mlibrary/heliotrope.git'
 echo "---------------------------------------------------"
 echo "                 Setup Heliotrope                  "
 echo "---------------------------------------------------"
 cd heliotrope
-bundle install
-./bin/bundle exec ./bin/setup
+su ubuntu -c 'bundle install'
+su ubuntu -c './bin/bundle exec ./bin/setup'
 
 ```
 
