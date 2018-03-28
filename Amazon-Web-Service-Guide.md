@@ -17,7 +17,7 @@ sudo DEBIAN_FRONTEND=noninteractive apt-get --assume-yes --option Dpkg::Options:
 echo "---------------------------------------------------"
 echo "              Installing Services                  "
 echo "---------------------------------------------------"
-sudo apt-get install --assume-yes mysql-server
+# sudo apt-get install --assume-yes mysql-server
 echo "---------------------------------------------------"
 echo "           Installing Dev Dependencies             "
 echo "---------------------------------------------------"
