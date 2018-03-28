@@ -4,7 +4,7 @@ AMI ID ubuntu/images/hvm-ssd/ubuntu-xenial-16.04-amd64-server-20180306 (ami-4e79
 #!/bin/bash
 
 echo "---------------------------------------------------"
-echo "              Script is running as Root            "
+echo "                 Start User Root                   "
 echo "---------------------------------------------------"
 echo "---------------------------------------------------"
 echo "                     Updating                      "
@@ -20,7 +20,7 @@ echo "---------------------------------------------------"
 # apt-get install --assume-yes mysql-server
 # mysql_secure_installation
 echo "---------------------------------------------------"
-echo "                   Starting Services               "
+echo "                 Starting Services                 "
 echo "---------------------------------------------------"
 # service mysql start
 echo "---------------------------------------------------"
@@ -36,19 +36,17 @@ gem install bundler
 echo "---------------------------------------------------"
 echo "                Switch User Ubuntu                 "
 echo "---------------------------------------------------"
+su ubuntu
 echo "---------------------------------------------------"
 echo "                 Clone Heliotrope                  "
 echo "---------------------------------------------------"
-su ubuntu -c git clone https://github.com/mlibrary/heliotrope.git
+git clone https://github.com/mlibrary/heliotrope.git
 echo "---------------------------------------------------"
-echo "                   Setup Heliotrope                "
+echo "                 Setup Heliotrope                  "
 echo "---------------------------------------------------"
 cd heliotrope
-su ubuntu -c bundle install
-su ubuntu -c ./bin/bundle exec ./bin/setup
-echo "---------------------------------------------------"
-echo "                    Done as Ubuntu                 "
-echo "---------------------------------------------------"
+bundle install
+./bin/bundle exec ./bin/setup
 
 ```
 
