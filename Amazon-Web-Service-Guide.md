@@ -27,6 +27,7 @@ echo "---------------------------------------------------"
 echo "             Installing Dev Dependencies           "
 echo "---------------------------------------------------"
 apt-get install --assume-yes build-essential
+apt-get install --assume-yes zlib1g-dev
 apt-get install --assume-yes git-core
 apt-get install --assume-yes default-jdk
 apt-get install --assume-yes ruby-dev
@@ -38,6 +39,7 @@ echo "---------------------------------------------------"
 echo "                Switch User Ubuntu                 "
 echo "---------------------------------------------------"
 su ubuntu << 'EOF'
+cd /home/ubuntu
 echo "---------------------------------------------------"
 echo "                 Clone Heliotrope                  "
 echo "---------------------------------------------------"
