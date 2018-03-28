@@ -28,6 +28,9 @@ echo "---------------------------------------------------"
 debconf-set-selections <<< 'mysql-server mysql-server/root_password password your_password'
 debconf-set-selections <<< 'mysql-server mysql-server/root_password_again password your_password'
 apt-get --assume-yes install mysql-server
+# sudo debconf-set-selections <<< 'mysql-community-server mysql-community-server/root-pass password your_password'
+# sudo debconf-set-selections <<< 'mysql-community-server mysql-community-server/re-root-pass password your_password'
+# sudo apt-get --assume-yes install mysql-community-server
 # apt-get --assume-yes install mysql-server
 # mysql_secure_installation
 echo "---------------------------------------------------"
