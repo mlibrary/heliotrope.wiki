@@ -38,6 +38,7 @@ apt-get install --assume-yes build-essential
 apt-get install --assume-yes zlib1g-dev
 apt-get install --assume-yes libclamav-dev
 apt-get install --assume-yes libmysqlclient-dev
+apt-get install --assume-yes libsqlite3-dev
 apt-get install --assume-yes git-core
 apt-get install --assume-yes default-jdk
 apt-get install --assume-yes ruby-dev
