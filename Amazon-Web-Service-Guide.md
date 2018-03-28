@@ -8,7 +8,7 @@
 * Instance location: Ohio, Zone A
 * Select a platform: Linux/Unix
 * Select a blueprint: OS Only Ubuntu 16.04 LTS
-* Add launch script
+* Add launch script:
 ```
 
 #!/bin/bash
@@ -46,6 +46,7 @@ EOF
 * Change SSH key pair: Default <<Download>>
 * Choose your instance plan: $5 month USD
 * Name your instance: Ubuntu-512MB-Ohio-1 x 1
+
 << Create >>
 
 ## [Amazon EC2](https://aws.amazon.com/ec2/)
