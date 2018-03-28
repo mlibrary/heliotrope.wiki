@@ -36,7 +36,7 @@ echo "             Install Dev Dependencies              "
 echo "---------------------------------------------------"
 apt-get install --assume-yes build-essential
 apt-get install --assume-yes zlib1g-dev
-apt-get install --assume-yes clamav
+apt-get install --assume-yes libclamav-dev
 apt-get install --assume-yes git-core
 apt-get install --assume-yes default-jdk
 apt-get install --assume-yes ruby-dev
