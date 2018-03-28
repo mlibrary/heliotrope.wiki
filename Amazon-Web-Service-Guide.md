@@ -68,8 +68,8 @@ echo "---------------------------------------------------"
 echo "---------------------------------------------------"
 echo "                 Startup Dev Servers               "
 echo "---------------------------------------------------"
-fcrepo_wrapper --config .wrap_conf/fcrepo_dev &
-solr_wrapper --config .wrap_conf/solr_dev &
+# fcrepo_wrapper --config .wrap_conf/fcrepo_dev &
+# solr_wrapper --config .wrap_conf/solr_dev &
 echo "---------------------------------------------------"
 echo "                 Initialize Heliotrope             "
 echo "---------------------------------------------------"
@@ -77,8 +77,8 @@ echo "---------------------------------------------------"
 echo "---------------------------------------------------"
 echo "                 Startup Test Servers              "
 echo "---------------------------------------------------"
-fcrepo_wrapper --config .wrap_conf/fcrepo_test &
-solr_wrapper --config .wrap_conf/solr_test &
+# fcrepo_wrapper --config .wrap_conf/fcrepo_test &
+# solr_wrapper --config .wrap_conf/solr_test &
 echo "---------------------------------------------------"
 echo "                 Run Test Suite                    "
 echo "---------------------------------------------------"
