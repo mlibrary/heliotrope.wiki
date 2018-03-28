@@ -43,7 +43,7 @@ git checkout -t origin/aws
 EOF
 
 ```
-* Change SSH key pair: Default <<Download>>
+* Change SSH key pair: Default << Download >>
 * Choose your instance plan: $5 month USD
 * Name your instance: Ubuntu-512MB-Ohio-1 x 1
 
