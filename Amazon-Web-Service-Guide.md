@@ -17,22 +17,14 @@
 export DEBIAN_FRONTEND=noninteractive
 export APT_LISTCHANGES_FRONTEND=none
 
-echo "executing autoremove"
 apt-get -fuy --force-yes autoremove
-
-echo "executing clean"
 apt-get --force-yes clean
-
-echo "executing update"
 apt-get update
-
-echo "executing dist-upgrade"
 apt-get --force-yes -o Dpkg::Options::="--force-confold" --force-yes -o Dpkg::Options::="--force-confdef" -fuy dist-upgrade
 
-echo "install git-core"
 apt-get --assume-yes install git-core
 
-echo "switch user ubuntu"
+# switch user ubuntu
 su ubuntu << 'EOF'
 cd ~
 git init
@@ -41,7 +33,7 @@ git fetch
 git checkout -t origin/aws
 EOF
 
-echo "launch on reboot"
+# launch on reboot
 cp /etc/rc.local ~ubuntu/aws/rc.local
 cat > /etc/rc.local <<EOF
 #!/bin/sh -e
