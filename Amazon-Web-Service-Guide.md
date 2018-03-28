@@ -1,5 +1,13 @@
 AMI ID ubuntu/images/hvm-ssd/ubuntu-xenial-16.04-amd64-server-20180306 (ami-4e79ed36)
 
+# Step 3: Configure Instance Details
+
+## Advanced Details
+
+### User data (*) As text ( ) As file [ ] Input is already base64 encoded
+
+You can specify user data to configure an instance or run a configuration script during launch. If you launch more than one instance at a time, the user data is available to all the instances in that reservation.
+
 ```
 #!/bin/bash
 
@@ -51,6 +59,11 @@ echo "---------------------------------------------------"
 cd heliotrope
 bundle install
 ./bin/bundle exec ./bin/setup
+echo "---------------------------------------------------"
+echo "                 Start Up Servers                  "
+echo "---------------------------------------------------"
+fcrepo_wrapper --config .wrap_conf/fcrepo_dev &
+solr_wrapper --config .wrap_conf/solr_dev &
 EOF
 
 ```
