@@ -15,24 +15,24 @@ echo "---------------------------------------------------"
 echo "                 Start User Root                   "
 echo "---------------------------------------------------"
 echo "---------------------------------------------------"
-echo "                     Updating                      "
+echo "                  Update Ubuntu                    "
 echo "---------------------------------------------------"
 apt-get update
 echo "---------------------------------------------------"
-echo "                     Upgrading                     "
+echo "                  Upgrade Ubuntu                   "
 echo "---------------------------------------------------"
 DEBIAN_FRONTEND=noninteractive apt-get --assume-yes --option Dpkg::Options::="--force-confdef" --option Dpkg::Options::="--force-confold" upgrade
 echo "---------------------------------------------------"
-echo "                 Installing Services               "
+echo "                 Install Services                  "
 echo "---------------------------------------------------"
 # apt-get install --assume-yes mysql-server
 # mysql_secure_installation
 echo "---------------------------------------------------"
-echo "                 Starting Services                 "
+echo "                  Start Services                   "
 echo "---------------------------------------------------"
 # service mysql start
 echo "---------------------------------------------------"
-echo "             Installing Dev Dependencies           "
+echo "             Install Dev Dependencies              "
 echo "---------------------------------------------------"
 apt-get install --assume-yes build-essential
 apt-get install --assume-yes zlib1g-dev
@@ -41,7 +41,7 @@ apt-get install --assume-yes git-core
 apt-get install --assume-yes default-jdk
 apt-get install --assume-yes ruby-dev
 echo "---------------------------------------------------"
-echo "                Installing Bundler                 "
+echo "                Install Bundler                    "
 echo "---------------------------------------------------"
 gem install bundler
 echo "---------------------------------------------------"
@@ -60,10 +60,31 @@ cd heliotrope
 bundle install
 ./bin/bundle exec ./bin/setup
 echo "---------------------------------------------------"
-echo "                 Start Up Servers                  "
+echo "                 Configure Heliotrope              "
+echo "---------------------------------------------------"
+# ./bin/bundle exec ./bin/rails admin
+# vi ./config/role_map.yml
+echo "---------------------------------------------------"
+echo "                 Startup Dev Servers               "
 echo "---------------------------------------------------"
 fcrepo_wrapper --config .wrap_conf/fcrepo_dev &
 solr_wrapper --config .wrap_conf/solr_dev &
+echo "---------------------------------------------------"
+echo "                 Initialize Heliotrope             "
+echo "---------------------------------------------------"
+# ./bin/bundle exec ./bin/rails hyrax:default_admin_set:create
+echo "---------------------------------------------------"
+echo "                 Startup Test Servers              "
+echo "---------------------------------------------------"
+fcrepo_wrapper --config .wrap_conf/fcrepo_test &
+solr_wrapper --config .wrap_conf/solr_test &
+echo "---------------------------------------------------"
+echo "                 Run Test Suite                    "
+echo "---------------------------------------------------"
+# ./bin/bundle exec ./bin/rails rubocop
+# ./bin/bundle exec ./bin/rails ruumba
+# ./bin/bundle exec ./bin/rails lib_spec
+# ./bin/bundle exec rspec
 EOF
 
 ```
