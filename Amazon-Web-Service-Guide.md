@@ -25,7 +25,10 @@ DEBIAN_FRONTEND=noninteractive apt-get --assume-yes --option Dpkg::Options::="--
 echo "---------------------------------------------------"
 echo "                 Install Services                  "
 echo "---------------------------------------------------"
-# apt-get install --assume-yes mysql-server
+debconf-set-selections <<< 'mysql-server mysql-server/root_password password your_password'
+debconf-set-selections <<< 'mysql-server mysql-server/root_password_again password your_password'
+apt-get --assume-yes install mysql-server
+# apt-get --assume-yes install mysql-server
 # mysql_secure_installation
 echo "---------------------------------------------------"
 echo "                  Start Services                   "
@@ -34,14 +37,14 @@ echo "---------------------------------------------------"
 echo "---------------------------------------------------"
 echo "             Install Dev Dependencies              "
 echo "---------------------------------------------------"
-apt-get install --assume-yes build-essential
-apt-get install --assume-yes zlib1g-dev
-apt-get install --assume-yes libclamav-dev
-apt-get install --assume-yes libmysqlclient-dev
-apt-get install --assume-yes libsqlite3-dev
-apt-get install --assume-yes git-core
-apt-get install --assume-yes default-jdk
-apt-get install --assume-yes ruby-dev
+apt-get --assume-yes install build-essential
+apt-get --assume-yes install zlib1g-dev
+apt-get --assume-yes install libclamav-dev
+apt-get --assume-yes install libmysqlclient-dev
+apt-get --assume-yes install libsqlite3-dev
+apt-get --assume-yes install git-core
+apt-get --assume-yes install default-jdk
+apt-get --assume-yes install ruby-dev
 echo "---------------------------------------------------"
 echo "                Install Bundler                    "
 echo "---------------------------------------------------"
