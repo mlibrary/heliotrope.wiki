@@ -3,50 +3,49 @@
 Ubuntu-16_04-LTS, 512 MB RAM, 1 vCPU, 20 GB SSD, Ubuntu, Ohio, Zone A (us-east-2a)
 
 ```
-
 #!/bin/bash
 
-update_upgrade_ubuntu() {
-  echo Updating and Upgrading Ubuntu...
-  sudo dpkg --configure -a
-  sudo apt-get update
-  DEBIAN_FRONTEND=noninteractive sudo apt-get -y -o Dpkg::Options::="--force-confdef" -o Dpkg::Options::="--force-confold" upgrade
-  sudo apt-get autoremove -y
-  sudo apt-get autoclean -y
-}
-
-setup_debconf_utils() {
-  echo Installing Debain configuration utilities...
-  sudo apt-get install -y debconf-utils
-}
-
-setup_mysql() {
-  # echo Stopping MySQL...
-  # service mysql stop
-  echo Installing MySQL...
-  sudo apt-get -y install mysql-server
-  # echo Securing installation...
-  # mysql_secure_installation
-  # echo Restarting MySQL...
-  # service mysql restart
-}
-
-setup_firewall() {
-  echo Enabling Ubuntu Firewall...
-  ufw enable
-  echo allow SSH Port 22
-  ufw allow 22
-  echo allow MySQL Port 3306
-  ufw allow 3306
-}
-
-# echo Exporting noninteractive mode...
-# export DEBIAN_FRONTEND="noninteractive"
-
-update_upgrade_ubuntu
-setup_debconf_utils
-setup_mysql
-# setup_firewall
+echo "---------------------------------------------------"
+echo "                   Start as Root                   "
+echo "---------------------------------------------------"
+echo "---------------------------------------------------"
+echo "                     Updating                      "
+echo "---------------------------------------------------"
+sudo apt-get update
+echo "---------------------------------------------------"
+echo "                     Upgrading                     "
+echo "---------------------------------------------------"
+sudo DEBIAN_FRONTEND=noninteractive apt-get --assume-yes --option Dpkg::Options::="--force-confdef" --option Dpkg::Options::="--force-confold" upgrade
+echo "---------------------------------------------------"
+echo "           Installing Dev Dependencies             "
+echo "---------------------------------------------------"
+sudo apt-get install --assume-yes mysql-server
+sudo apt-get install --assume-yes git-core
+sudo apt-get install --assume-yes ruby-bundler
+echo "---------------------------------------------------"
+echo "                    Done as Root                   "
+echo "---------------------------------------------------"
+echo "---------------------------------------------------"
+echo "                   Start as Ubuntu                 "
+echo "---------------------------------------------------"
+echo "---------------------------------------------------"
+echo "                   Start Services                  "
+echo "---------------------------------------------------"
+# mysql_secure_installation
+service mysql start
+echo "---------------------------------------------------"
+echo "                   Clone Heliotrope                "
+echo "---------------------------------------------------"
+git clone https://github.com/mlibrary/heliotrope.git
+echo "---------------------------------------------------"
+echo "                   Setup Heliotrope                "
+echo "---------------------------------------------------"
+cd heliotrope
+bundle install
+./bin/bundle exec ./bin/setup
+echo "---------------------------------------------------"
+echo "                    Done as Ubuntu                 "
+echo "---------------------------------------------------"
 
 ```
 
