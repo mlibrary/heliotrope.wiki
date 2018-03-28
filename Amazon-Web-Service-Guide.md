@@ -1,6 +1,4 @@
-[Amazon Lightsail](https://lightsail.aws.amazon.com)
-
-Ubuntu-16_04-LTS, 512 MB RAM, 1 vCPU, 20 GB SSD, Ubuntu, Ohio, Zone A (us-east-2a)
+AMI ID ubuntu/images/hvm-ssd/ubuntu-xenial-16.04-amd64-server-20180306 (ami-4e79ed36)
 
 ```
 #!/bin/bash
@@ -41,7 +39,6 @@ echo "---------------------------------------------------"
 echo "                   Setup Heliotrope                "
 echo "---------------------------------------------------"
 cd heliotrope
-bundle install
 ./bin/bundle exec ./bin/setup
 echo "---------------------------------------------------"
 echo "                    Done as Ubuntu                 "
