@@ -34,14 +34,12 @@ git checkout -t origin/aws
 EOF
 
 # launch on reboot
-cp /etc/rc.local ~ubuntu/aws/rc.local
+cp -f /etc/rc.local ~ubuntu/rc.local
 cat > /etc/rc.local <<EOF
 #!/bin/sh -e
 ~ubuntu/aws/launch.sh
 exit 0
 EOF
-
-echo "reboot"
 reboot
 
 ```
