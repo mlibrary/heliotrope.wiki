@@ -14,38 +14,42 @@
 #!/bin/bash
 
 #using export is important since some of the commands in the script will fire in a subshell
-export DEBIAN_FRONTEND=noninteractive &&
-export APT_LISTCHANGES_FRONTEND=none &&
+export DEBIAN_FRONTEND=noninteractive
+export APT_LISTCHANGES_FRONTEND=none
 
-echo "executing autoremove" &&
-apt-get -fuy --force-yes autoremove &&
+echo "executing autoremove"
+apt-get -fuy --force-yes autoremove
 
-echo "executing clean" &&
-apt-get --force-yes clean &&
+echo "executing clean"
+apt-get --force-yes clean
 
-echo "executing update" &&
-apt-get update &&
+echo "executing update"
+apt-get update
 
-echo "executing dist-upgrade" &&
+echo "executing dist-upgrade"
 apt-get --force-yes -o Dpkg::Options::="--force-confold" --force-yes -o Dpkg::Options::="--force-confdef" -fuy dist-upgrade
 
-echo "install git-core" &&
-apt-get --assume-yes install git-core &&
+echo "install git-core"
+apt-get --assume-yes install git-core
 
-echo "switch user ubuntu" &&
+echo "switch user ubuntu"
 su ubuntu << 'EOF'
 cd ~
 git init
 git remote add origin https://github.com/gkostin1966/heliotrope.git
 git fetch
 git checkout -t origin/aws
-EOF &&
+EOF
 
-echo "swap rc.local" &&
-cat /etc/rc.local > ~ubuntu/aws/rc.local.root &&
-cat ~ubuntu/aws/rc.local.ubuntu > /etc/rc.local &&
+echo "launch on reboot"
+cp /etc/rc.local ~ubuntu/aws/rc.local
+cat > /etc/rc.local <<EOF
+#!/bin/sh -e
+~ubuntu/aws/launch.sh
+exit 0
+EOF
 
-echo "reboot" &&
+echo "reboot"
 reboot
 
 ```
