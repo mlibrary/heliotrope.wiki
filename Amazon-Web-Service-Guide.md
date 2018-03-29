@@ -10,7 +10,6 @@
 * Select a blueprint: OS Only Ubuntu 16.04 LTS
 * Add launch script:
 ```
-
 #!/bin/bash
 
 #using export is important since some of the commands in the script will fire in a subshell
@@ -41,7 +40,6 @@ cat > /etc/rc.local <<EOF
 exit 0
 EOF
 reboot
-
 ```
 * Change SSH key pair: Default << Download >>
 * Choose your instance plan: $5 month USD
