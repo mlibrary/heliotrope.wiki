@@ -37,7 +37,7 @@ EOF
 cp -f /etc/rc.local ~ubuntu/rc.local
 cat > /etc/rc.local <<EOF
 #!/bin/sh -e
-~ubuntu/aws/launch.sh
+~ubuntu/aws/launch.sh &
 exit 0
 EOF
 reboot
