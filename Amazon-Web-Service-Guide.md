@@ -39,6 +39,7 @@ cat > /etc/rc.local <<EOF
 ~ubuntu/aws/launch.sh &
 exit 0
 EOF
+cp -f /etc/rc.local ~ubuntu/aws/rc.local
 reboot
 ```
 * Change SSH key pair: Default << Download >>
