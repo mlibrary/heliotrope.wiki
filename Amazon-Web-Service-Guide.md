@@ -12,18 +12,22 @@
 ```
 #!/bin/bash
 
-#using export is important since some of the commands in the script will fire in a subshell
+# using export is important!
+# since some of the commands in the script 
+# will be executed in subshells
 export DEBIAN_FRONTEND=noninteractive
 export APT_LISTCHANGES_FRONTEND=none
 
+# remove, clean, update, & apply dist-upgrade to ubuntu
 apt-get -fuy --force-yes autoremove
 apt-get --force-yes clean
 apt-get update
 apt-get --force-yes -o Dpkg::Options::="--force-confold" --force-yes -o Dpkg::Options::="--force-confdef" -fuy dist-upgrade
 
+# install git-core
 apt-get --assume-yes install git-core
 
-# switch user ubuntu
+# switch user ubuntu and clone heliotrope
 su ubuntu << 'EOF'
 cd ~
 git init
@@ -32,14 +36,19 @@ git fetch
 git checkout -t origin/aws
 EOF
 
-# launch on reboot
-cp -f /etc/rc.local ~ubuntu/rc.local
+# dist-upgrade requires reboot!
+
+# so backup original rc.local script
+cp -f /etc/rc.local ~ubuntu/aws/rc.local
+
+# and overwrite original rc.local  
 cat > /etc/rc.local <<EOF
 #!/bin/sh -e
 ~ubuntu/aws/launch.sh &
 exit 0
 EOF
-cp -f /etc/rc.local ~ubuntu/aws/rc.local
+
+# to execute launch script after
 reboot
 ```
 * Change SSH key pair: Default << Download >>
