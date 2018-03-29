@@ -36,12 +36,12 @@ git fetch
 git checkout -t origin/aws
 EOF
 
-# dist-upgrade requires reboot!
+# ubuntu dist-upgrade requires reboot!
 
 # so backup original rc.local script
 cp -f /etc/rc.local ~ubuntu/aws/rc.local
 
-# and overwrite original rc.local  
+# and overwrite the original rc.local script  
 cat > /etc/rc.local <<EOF
 #!/bin/sh -e
 ~ubuntu/aws/launch.sh &
