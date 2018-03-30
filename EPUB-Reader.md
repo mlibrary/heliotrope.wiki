@@ -8,6 +8,7 @@ To display EPUBs in a web browser, heliotrope includes [cozy-sun-bear](https://g
 * Customizable reading preferences (scroll-mode, font size adjustments, color schemes)
 * Custom branding for publisher (colors, logo)
 * Navigation back to previous page
+* Support for EPUB and WebGL interaction ([Example](https://www.fulcrum.org/epubs/bz60cw28v?locale=en&publisher=gabii))
 
 ## Formatting EPUBs for Optimum Display
 See the [Fulcrum Edition specification](https://github.com/mlibrary/heliotrope/wiki/Fulcrum-Edition-1.0-Specification) for EPUBs to learn how to markup and structure your EPUB file.
