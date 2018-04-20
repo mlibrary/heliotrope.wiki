@@ -6,9 +6,6 @@ rails ci                                              # Run the ci build
 ...
 rails heliotrope:add_sipity_entities                  # Add sipity entites for existing works that were created prior to CC 1.7.0 workflows(sipity)
 rails heliotrope:clean_cache                          # Clean the IIIF cache and the uploads directory
-rails heliotrope:clear_all_caches                     # clear all lib caches
-rails heliotrope:clear_epub_cache                     # clear epub cache
-rails heliotrope:clear_webgl_cache                    # clear webgl cache
 rails heliotrope:ga_cache                             # cache google analytics data
 rails heliotrope:monograph_urls[monograph_id]         # get file_set urls and file_set labels for a monograph
 rails heliotrope:output_upload_dates                  # print the upload_dates of all file_sets
