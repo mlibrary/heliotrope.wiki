@@ -4,7 +4,7 @@ We'd love your help towards improving Fulcrum. There are a few guidelines that w
 As a part of The Samvera Community ecosystem, we are dedicated to providing a welcoming and positive experience for all its members, whether they are at a formal gathering, in a social setting, or taking part in activities online. Please see the [Samvera Community Code of Conduct](https://wiki.duraspace.org/display/samvera/Code+of+Conduct) for more information.
 
 ## Developers
-If you'd like to help the development effort and you're not sure where to get started, we encourage you to [send an e-mail to our developers list](https://github.com/mlibrary/heliotrope#helpcontact). There are other ways to help, too.
+If you'd like to help the development effort and you're not sure where to get started, we encourage you to [send an e-mail to our developers list](https://github.com/mlibrary/heliotrope#helpcontact) or [view our open issues](https://tools.lib.umich.edu/jira/projects/HELIO/issues). There are other ways to help, too.
 
 * The Hyrax user interface is translated into a number of languages, and many of these translations come from Google Translate. The additional features in Heliotrope have not yet been translated. If you are a native or fluent speaker of a non-English language, your help improving and adding to these translations are most welcome.
 * Contribute a user story.
