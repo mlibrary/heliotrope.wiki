@@ -3,7 +3,7 @@
 * [[Rake Tasks|Rake-Tasks]]
 * [[The Way|The-Way]]
 ---
+* [checkpoint](https://github.com/mlibrary/checkpoint)
 * [Cosign Main Page](http://webservices.itcs.umich.edu/mediawiki/cosign/index.php/Main_Page)
 * [cozy sun bear wiki](https://github.com/mlibrary/cozy-sun-bear/wiki)
-* [checkpoint](https://github.com/mlibrary/checkpoint)
 * [keycard](https://github.com/mlibrary/keycard)
