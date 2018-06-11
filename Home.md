@@ -4,6 +4,7 @@ As we work to build a publishing platform using Samvera, this wiki is a place fo
 * [[Authentication Authorization Integration|Authentication-Authorization-Integration]]
     * [[Checkpoint Integration|Checkpoint-Integration]]
     * [[Cosign Integration|Cosign-Integration]]
+
     * [[Keycard Integration|Keycard-Integration]]
 * [[Background Jobs (Resque and Redis)|Background-Jobs]]
 * [[Deploying the App|Deploying-the-App]]
