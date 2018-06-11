@@ -1,6 +1,6 @@
 [Embedded Discovery Service](https://wiki.shibboleth.net/confluence/x/AgAN)
 
-The Javascript from _git://git.shibboleth.net/js-embedded-discovery.git_ was lasted copied into the assets directory in Jun, 2018.
+The Javascript from _git://git.shibboleth.net/js-embedded-discovery.git_ was last copied into the assets directory in Jun, 2018.
 
 ```
 ./app/assets/images/fulcrum-logo.png
