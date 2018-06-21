@@ -1,5 +1,6 @@
 ## [[Table of Contents|Home]]   
 * [[Developer Guides|Developer-Guides]]
+* [[Metadata Fields|Metadata-Fields]]
 * [[Rake Tasks|Rake-Tasks]]
 * [[The Way|The-Way]]
 ---
