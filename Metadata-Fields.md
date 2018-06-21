@@ -6,13 +6,11 @@ See [heliotrope/lib/metadata_fields.rb](heliotrope/lib/metadata_fields.rb) for m
 
 The following table maybe out of date but you may find useful.
 
-Metadata | Object | RDF | Field | Required | Multi | Value | Comment
+Metadata | Object | Field | Required | Multi | Value | Comment | RDF Predicate
 --- | --- | --- | --- | --- | --- | --- | ---
-alt_text | file_set | ::RDF::Vocab::SCHEMA.accessibilityFeature | Alternative Text | true | yes | string | [HTML alt Attribute](https://www.w3schools.com/tags/att_alt.asp)
-doi | universal | ::RDF::Vocab::Identifiers.doi | DOI | | | 10.NNNN.N/*identifier* | [Digital Object Identifier](https://en.wikipedia.org/wiki/Digital_object_identifier)
-hdl | universal | ::RDF::Vocab::Identifiers.hdl | Handle | | | 2027/fulcrum.*noid* | [Handle System](https://en.wikipedia.org/wiki/Handle_System)
-identifier | universal | ::RDF::Vocab::DC.identifier | Legacy ID | | yes | string | Legacy Identifier(s) where type is determined by regular expression matching
-title | universal | ::RDF::Vocab::DC.title | Title | true | yes | string | Title of Resource
-
-
-
+alt_text | file_set | Alternative Text | true | yes | string | [HTML alt Attribute](https://www.w3schools.com/tags/att_alt.asp) | ::RDF::Vocab::SCHEMA.accessibilityFeature
+doi | universal | DOI | | | 10.NNNN.N/*identifier* | [Digital Object Identifier](https://en.wikipedia.org/wiki/Digital_object_identifier) | ::RDF::Vocab::Identifiers.doi
+hdl | universal | Handle | | | 2027/fulcrum.*noid* | [Handle System](https://en.wikipedia.org/wiki/Handle_System) | ::RDF::Vocab::Identifiers.hdl
+identifier | universal | Legacy ID | | yes | string | Legacy Identifier(s) where type is determined by regular expression matching | ::RDF::Vocab::DC.identifier
+series | monograph | Series | | yes_split | | | ::RDF::Vocab::DCMIType.Collection
+title | universal | Title | true | yes | string | Title of Resource | ::RDF::Vocab::DC.title
