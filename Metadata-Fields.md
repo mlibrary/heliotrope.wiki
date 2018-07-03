@@ -4,12 +4,12 @@ The mappings are currently in-flux but documented in a [Google Spreadsheet](http
 
 See [heliotrope/lib/metadata_fields.rb](heliotrope/lib/metadata_fields.rb) for metadata fields used by the importer
 
-The following table maybe out of date but you may find useful.
+The following table maybe out-of-date but you may find useful.
 
 Metadata | Object | Field | Required | Multi | Value | Comment | RDF Predicate
 --- | --- | --- | --- | --- | --- | --- | ---
 alt_text | file_set | Alternative Text | true | yes | string | [HTML alt Attribute](https://www.w3schools.com/tags/att_alt.asp) | ::RDF::Vocab::SCHEMA.accessibilityFeature
-doi | universal | DOI | | | 10.NNNN.N/*identifier* | [Digital Object Identifier](https://en.wikipedia.org/wiki/Digital_object_identifier) | ::RDF::Vocab::Identifiers.doi
+doi | universal | DOI | | | 10.NNNN/*identifier* where NNNN >= 1000 | [Digital Object Identifier](https://en.wikipedia.org/wiki/Digital_object_identifier) | ::RDF::Vocab::Identifiers.doi
 external_resource_url | file_set | External Resource URL | | | URI | URL of external resource which is mutually exclusive with original file | ::RDF::Vocab::Identifiers.uri
 hdl | universal | Handle | | | 2027/fulcrum.*noid* | [Handle System](https://en.wikipedia.org/wiki/Handle_System) | ::RDF::Vocab::Identifiers.hdl
 identifier | universal | Legacy ID | | yes | string | Legacy Identifier(s) where type is determined by regular expression matching | ::RDF::Vocab::DC.identifier
