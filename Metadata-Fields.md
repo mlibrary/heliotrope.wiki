@@ -2,7 +2,7 @@ Most object's metadata fields in Heliotrope are mapped to a RDF predicate, have 
 
 The mappings are currently in-flux but documented in a [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1Xzod0SL-Dev1Bh5TklU0OuvSsQhErfG_huDP3dpLcPo/edit?usp=sharing). Each object's mappings are confined to their own sheet tab (toggle a different sheet with the tabs in the bottom of the page).
 
-See [heliotrope/lib/metadata_fields.rb](heliotrope/lib/metadata_fields.rb) for metadata fields used by the importer
+See [heliotrope/lib/metadata_fields.rb](https://github.com/mlibrary/heliotrope/blob/master/lib/metadata_fields.rb) for metadata fields used by the importer
 
 The following table maybe out-of-date but you may find useful.
 
