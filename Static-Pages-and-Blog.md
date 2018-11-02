@@ -53,7 +53,9 @@ Modify the YAML front matter for the blog post to include the title, post author
 
 The post should be written in a mix of markdown and HTML, with the majority of the syntax in markdown. 
 
-Most likely, you will only need to use HTML when inserting images within the post. [This post is a good example](https://github.com/mlibrary/heliotrope/blob/master/fulcrum/_posts/2018-08-01-humanities-ebook-launches.markdown) of how images should be marked up within a post. Image files should be placed in `/fulcrum/img/blog/` and their filenames should correspond with the date of the blog post file. For example, blog post `2018-08-01-humanities-ebook-launches.markdown` has includes images with filenames like `2018-08-01-heb-catalog.jpeg`.
+Most likely, you will only need to use HTML when inserting images within the post. [This post is a good example](https://github.com/mlibrary/heliotrope/blob/master/fulcrum/_posts/2018-08-01-humanities-ebook-launches.markdown) of how images should be marked up within a post. Note the CSS classes on the `<img>` element that help create a responsive image.
+
+Image files should be placed in `/fulcrum/img/blog/` and their filenames should correspond with the date of the blog post file. For example, blog post `2018-08-01-humanities-ebook-launches.markdown` includes images with filenames like `2018-08-01-heb-catalog.jpeg`.
 
 If you want to set a feature or lead image for a post ([see example](https://www.fulcrum.org/blog/2018/04/05/gabii-on-fulcrum/)) you can do so by adding basic YAML front matter that includes the filename, alt text, and image caption. For example:
 
