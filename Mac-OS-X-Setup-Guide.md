@@ -59,9 +59,10 @@ _(Moses notes: I had a similar issue and solved it with a slightly different inc
 ```
 bundle config build.clamav --with-opt-include=/usr/local/opt/openssl/include/ --with-clamav-include=/usr/local/include/
 ```
-_(conorom notes 20181129: Post upgrade to Mojave on a filesystem that hasn't run heliotrope in a while I needed a workaround to resolve nokogiri and nokogumbo install issues. Search for "Unable to find libraries on macOS Mojave" here https://www.nokogiri.org/tutorials/installing_nokogiri.html#install_with_system_libraries)_
+_(conorom notes 20181129: Post upgrade to Mojave on a filesystem that hasn't run heliotrope in a while I needed a workaround to resolve nokogiri and nokogumbo install issues (in addition to reinstalling Homebrew and its packages where problems were encountered (like ImageMagick... see final edit). Search for "Unable to find libraries on macOS Mojave" here https://www.nokogiri.org/tutorials/installing_nokogiri.html#install_with_system_libraries)
+edit: in fact, the same Apple developer library solution is needed to get ImageMagick back working, otherwise one of our system specs fails, see: https://glucode.com/blog/installing-rmagick-gem-with-imagemagick-and-homebrew-on-macos-10-14-mojave_
 ```
-# For me, installing this seems to get the Mojave install to complete:
+# For me, installing this seems to get bundle install to complete on Mojave:
 open /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg
 ```
 
