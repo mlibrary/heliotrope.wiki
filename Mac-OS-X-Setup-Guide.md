@@ -59,14 +59,10 @@ _(Moses notes: I had a similar issue and solved it with a slightly different inc
 ```
 bundle config build.clamav --with-opt-include=/usr/local/opt/openssl/include/ --with-clamav-include=/usr/local/include/
 ```
-_(conorom Mojave notes 20181129: Post upgrade to Mojave on a filesystem that hasn't run heliotrope in a while I needed some new workarounds.)_
+_(conorom notes 20181129: Post upgrade to Mojave on a filesystem that hasn't run heliotrope in a while I needed a workaround to resolve nokogiri and nokogumbo install issues. Search for "Unable to find libraries on macOS Mojave" here https://www.nokogiri.org/tutorials/installing_nokogiri.html#install_with_system_libraries)_
 ```
-# nokogiri, nokogumbo problems:
+# For me, installing this seems to get the Mojave install to complete:
 open /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg
-https://www.nokogiri.org/tutorials/installing_nokogiri.html#install_with_system_libraries
-
-# clamav problems (change `1.0.2q` to the version you see when you run `brew info openssl`)
-export C_INCLUDE_PATH=$C_INCLUDE_PATH:/usr/local/Cellar/openssl/1.0.2q/includeexport LDFLAGS="$LDFLAGS -arch x86_64 -flat_namespace -undefined suppress -L/usr/local/Cellar/openssl/1.0.2q/lib/"
 ```
 
 My third attempt at
