@@ -66,6 +66,21 @@ edit: in fact, the same Apple developer library solution is needed to get ImageM
 open /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg
 ```
 
+_Saturday, April 13, 2019 
+Mojave bundle install error_
+```
+linking shared-object mysql2/mysql2.bundle
+ld: library not found for -lssl
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+make: *** [mysql2.bundle] Error 1
+
+make failed, exit code 2
+```
+_Solution to link error_
+[https://github.com/brianmario/mysql2/issues/1005](https://github.com/brianmario/mysql2/issues/1005)
+```
+$ bundle config --local build.mysql2 "--with-ldflags=-L/usr/local/opt/openssl/lib --with-cppflags=-I/usr/local/opt/openssl/include"
+```
 My third attempt at
 ```
 $ bundle install
