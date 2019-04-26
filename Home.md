@@ -7,7 +7,6 @@ As we work to build a publishing platform using Samvera, this wiki is a place fo
     * [[Embedded Discovery Service Integration|Embedded-Discovery-Service-Integration]]
     * [[Keycard Integration|Keycard-Integration]]
 * [[Background Jobs (Resque and Redis)|Background-Jobs]]
-* [[Deploying the App|Deploying-the-App]]
 * [[Developer Guides|Developer-Guides]]
     * [[Amazon Web Service Guide|Amazon-Web-Service-Guide]]
     * [[Developer VM Setup|Developer-VM-Setup]]
