@@ -49,6 +49,7 @@ I then manually translated the steps inside of [bootstrap.sh](https://github.com
 $ brew update
 $ brew install mysql
 $ brew install clamav
+$ brew install poppler
 ```
 I attempted a bundle install for a second time and it still failed.  After some googling I came across this <http://patshaughnessy.net/2011/10/31/dont-be-terrified-of-building-native-extensions> and this <http://bundler.io/v1.12/man/bundle-config.1.html> which I translate to:
 ```
