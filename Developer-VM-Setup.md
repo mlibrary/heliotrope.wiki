@@ -1,3 +1,5 @@
+note: these instructions should still offer the basis of a development VM but have not been tested in some time. At a minimum poppler-utils need to be added to the VM after setup for tests to pass.
+
 # Overview
 
 It's possible to use a Vagrant based VM to run a full Hydra development environment for the heliotrope repository.  You can build a vanilla VM and install all of the required decencies yourself, or you can start with the box that DCE maintains for Hydra Camp which has the following dependencies and tools pre-installed:
