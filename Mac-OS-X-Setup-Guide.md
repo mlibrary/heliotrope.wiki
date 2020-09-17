@@ -65,6 +65,7 @@ bundle install
 # you can check which version of v8 is installed with `brew ls --versions v8`. It's been 3.15 for a long time.
 gem install therubyracer -v 0.12.3 -- --with-v8-dir=/usr/local/opt/v8@3.15
 # `bundle install` again until no failures are seen
+bundle exec rake webpacker:compile
 ```
 
 # Updating Ruby
