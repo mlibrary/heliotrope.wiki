@@ -16,74 +16,93 @@ When I attempted to use Git for the first time from the command line I was walke
 To install Homebrew I just cut and pasted the command as per instructions on the [website](http://brew.sh/).  [Sourabh](http://sourabhbajaj.com/mac-setup/Homebrew/README.html) seems to have done the same thing. 
 ***
 # [Java](https://www.java.com/en/)
-The first thing I did was install [jenv](http://www.jenv.be/) using Homebrew which is a lot like [rbenv](http://rbenv.org/).  Once jenv was installed I used the ` $ jenv add ` command to get the latest version of Java from Oracle.  [Sourabh](http://sourabhbajaj.com/mac-setup/Java/README.html) directly installs Java from Oracle.
+The first thing I did was install [jenv](http://www.jenv.be/) using Homebrew which is a lot like [rbenv](http://rbenv.org/).  Once jenv was installed I used the ` jenv add ` command to get the latest version of Java from Oracle.  [Sourabh](http://sourabhbajaj.com/mac-setup/Java/README.html) directly installs Java from Oracle.
+This is optional though. Just download and install Java 8 runtime and you should be good.
 ***
 # [Ruby](https://www.ruby-lang.org/en/)
 The first thing I did was install [rbenv](http://rbenv.org/) using Homebrew.
+
+We need a bunch of packages from Homebrew. Openssl is one to watch. Many gems need this and there is an incompatibility with openssl 1.0.x in newer Ruby versions.
+So I'll list that one separately, because it gives a message about how to ensure other gems use the Homebrew 1.1.x version of openssl which saves you a lot of headaches.
 ```
-$ brew update
-$ brew install rbenv ruby-build rbenv-default-gems
+brew update
+brew install openssl rbenv ruby-build rbenv-default-gems
+# add the following to ~/.bash_profile as per message from ruby-build installer
+# export RUBY_CONFIGURE_OPTS="--with-openssl-dir=$(brew --prefix openssl@1.1)"
 ```
 Then I installed a version of ruby using rbenv.
 ```
 # list all available versions:
-$ rbenv install -l
+rbenv install -l
 
 # install a Ruby version:
-$ rbenv install <ruby-version>
+rbenv install <ruby-version from .ruby-version required>
 ```   
 After making the newly installed ruby my active ruby I installed the bundler gem.
 ```
 # set active ruby version:
-$ rbenv global <ruby-version>
+rbenv global <ruby-version, probably best to use same as .ruby-version>
 
 # install bundler gem:
-$ gem install bundler
+gem install bundler
 ```
 [Sourabh](http://sourabhbajaj.com/mac-setup/Ruby/README.html) installs a few other things as well, including rails.
 ***
 # [[Heliotrope|Home]]
-I followed the instructions in the Heliotrope [README.md](https://github.com/mlibrary/heliotrope/blob/master/README.md) which failed on the bundle install step.
-I then manually translated the steps inside of [bootstrap.sh](https://github.com/mlibrary/heliotrope/blob/master/bootstrap.sh), ignoring the cd /vagrant, to the following Homebrew commands:
 ```
-$ brew update
-$ brew install mysql
-$ brew install clamav
-$ brew install poppler
-```
-I attempted a bundle install for a second time and it still failed.  After some googling I came across this <http://patshaughnessy.net/2011/10/31/dont-be-terrified-of-building-native-extensions> and this <http://bundler.io/v1.12/man/bundle-config.1.html> which I translate to:
-```
-$ brew install openssl
-$ bundle config build.clamav --with-opt-include=/usr/local/Cellar/openssl/1.0.2h_1/include
-```
-_(Moses notes: I had a similar issue and solved it with a slightly different incantation due to different Homebrew setup or version. Also, it is worth noting here that ClamAV is an open-source malware detector that contains malware signatures that may cause other antivirus software like SCEP running on your development machine to freak out.)_
-```
-bundle config build.clamav --with-opt-include=/usr/local/opt/openssl/include/ --with-clamav-include=/usr/local/include/
-```
-_(conorom notes 20181129: Post upgrade to Mojave on a filesystem that hasn't run heliotrope in a while I needed a workaround to resolve nokogiri and nokogumbo install issues (in addition to reinstalling Homebrew and its packages where problems were encountered (like ImageMagick... see final edit). Search for "Unable to find libraries on macOS Mojave" here https://www.nokogiri.org/tutorials/installing_nokogiri.html#install_with_system_libraries)
-edit: in fact, the same Apple developer library solution is needed to get ImageMagick back working, otherwise one of our system specs fails, see: https://glucode.com/blog/installing-rmagick-gem-with-imagemagick-and-homebrew-on-macos-10-14-mojave_
-```
-# For me, installing this seems to get bundle install to complete on Mojave:
-open /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg
+brew update # if you didn't just do it already
+
+# now I'll just chain all the other Homebrew packages here
+# note yarn also installs node at a much higher version than the production machines but it doesn't seem to matter
+brew install mysql clamav ffmpeg qpdf imagemagick v8 yarn redis
+
+# with the ~/.bash_profile openssl fix above you avoid a lot of errors in installing gems (especially native extension gems)
+# but there is still one native extension gem that needs a special flag, therubyracer
+
+# try a `bundle install`, if it hangs up install the gem per the second command
+bundle install
+
+# you can check which version of v8 is installed with `brew ls --versions v8`. It's been 3.15 for a long time.
+gem install therubyracer -v 0.12.3 -- --with-v8-dir=/usr/local/opt/v8@3.15
+# `bundle install` again until no failures are seen
 ```
 
-_Saturday, April 13, 2019 
-Mojave bundle install error_
-```
-linking shared-object mysql2/mysql2.bundle
-ld: library not found for -lssl
-clang: error: linker command failed with exit code 1 (use -v to see invocation)
-make: *** [mysql2.bundle] Error 1
+# Updating Ruby
 
-make failed, exit code 2
+We're not using point versions of Ruby and need to update several times per year.
+Many of the generic install instructions for Ruby above still apply but I'll add this section as well.
+
 ```
-_Solution to link error_
-[https://github.com/brianmario/mysql2/issues/1005](https://github.com/brianmario/mysql2/issues/1005)
+cd heliotrope
+# note: best to stop mysql before starting this with `mysql.server stop` to avoid problems
+# also stop Solr dev server to minimize the risk of your core will get blown away when restarted
+# just stop everything before doing this!
+brew upgrade rbenv ruby-build
+rbenv install --list-all # hopefully not needed as the version you want is now available
+cat .ruby-version
+rbenv install 2.x.y # whatever version was in .ruby-version
+# wait an absolute age
+gem install bundler
+bundle install
+# wait absolute age part deux, then work around dodgy native extensions gems (probably just `therubyracer`, see above) if needed and `bundle install` again
 ```
-$ bundle config --local build.mysql2 "--with-ldflags=-L/usr/local/opt/openssl/lib --with-cppflags=-I/usr/local/opt/openssl/include"
+
+
+# Useful commands
+
 ```
-My third attempt at
+# start from scratch.... delete all Rubies, gems and Homebrew packages
+rbenv versions
+rbenv uninstall 2.x.y # do for all versions
+brew remove --force $(brew list)
+rm -rf /usr/local/lib/ruby
+
+# update package lists
+brew update
+
+# checking what Homebrew packages are installed
+brew ls --versions <package name>
+
+# checking what Homebrew packages are available
+brew search
 ```
-$ bundle install
-```
-was successful and the rest, as they say, is history...
