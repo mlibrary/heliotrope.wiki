@@ -70,7 +70,7 @@ bundle exec rake webpacker:compile
 
 # Updating Ruby
 
-We're not using point versions of Ruby and need to update several times per year.
+We're now using point versions of Ruby and need to update several times per year.
 Many of the generic install instructions for Ruby above still apply but I'll add this section as well.
 
 ```
