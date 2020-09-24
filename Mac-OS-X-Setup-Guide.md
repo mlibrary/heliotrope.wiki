@@ -28,7 +28,7 @@ So I'll list that one separately, because it gives a message about how to ensure
 brew update
 brew install openssl rbenv ruby-build rbenv-default-gems
 # add the following to ~/.bash_profile as per message from ruby-build installer
-# export RUBY_CONFIGURE_OPTS="--with-openssl-dir=$(brew --prefix openssl@1.1)"
+export RUBY_CONFIGURE_OPTS="--with-openssl-dir=$(brew --prefix openssl@1.1)"
 ```
 Then I installed a version of ruby using rbenv.
 ```
