@@ -16,6 +16,7 @@ As we work to build a publishing platform using Samvera, this wiki is a place fo
 * [[Developer Notes|Developer-Notes]]
 * [[EPUB Reader|EPUB-Reader]]
 * [[Fulcrum Edition 1.0 Spec|Fulcrum-Edition-1.0-Specification]]
+* [[Other Ancillary Repositories|Ancillary-Repositories]]
 * [[How to Contribute|How-to-Contribute]]
 * [[Import records from CSV|Import-records-from-CSV-files]]
     * [[How to save an Excel sheet in CSV format|Save-Excel-Sheet-As-CSV]]
