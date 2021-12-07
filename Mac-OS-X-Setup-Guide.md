@@ -56,15 +56,8 @@ brew update # if you didn't just do it already
 # note yarn also installs node at a much higher version than the production machines but it doesn't seem to matter
 brew install mysql clamav ffmpeg qpdf imagemagick v8 yarn redis
 
-# with the ~/.bash_profile openssl fix above you avoid a lot of errors in installing gems (especially native extension gems)
-# but there is still one native extension gem that needs a special flag, therubyracer
-
-# try a `bundle install`, if it hangs up install the gem per the second command
 bundle install
 
-# you can check which version of v8 is installed with `brew ls --versions v8`. It's been 3.15 for a long time.
-gem install therubyracer -v 0.12.3 -- --with-v8-dir=/usr/local/opt/v8@3.15
-# `bundle install` again until no failures are seen
 bundle exec rake webpacker:compile
 ```
 
