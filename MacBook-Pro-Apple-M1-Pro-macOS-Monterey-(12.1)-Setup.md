@@ -60,7 +60,9 @@ I use Homebrew as my package manager.  If you don't you may find the rest of thi
 ***
 
 [Sourcetree](https://www.sourcetreeapp.com/) - Visual Repository Tool
+
 [Toolbox App](https://www.jetbrains.com/toolbox-app/) - Manage your JetBrains tools easily
+
 [Rubymine](https://www.jetbrains.com/ruby/) - Ruby and Rails IDE
 
 ***
