@@ -90,8 +90,8 @@ jenv local ?.?.?
 
 cat .node-version 
 => 14.18.2
-node --version`
-nodenv local ?.?.?`
+node --version
+nodenv local ?.?.?
 
 cat .ruby-version 
 => 2.7.4
