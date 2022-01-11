@@ -3,3 +3,4 @@
 *  [[Mac OS X Setup Guide|Mac-OS-X-Setup-Guide]]   
 *  [[Install MySQL on OS X El Capitan|Install-MySQL-on-OS-X-El-Capitan]]
 *  [[Hydra Derivatives|Hydra-Derivatives]]
+*  [[MacBook Pro Apple M1 Pro macOS Monterey Setup|MacBook-Pro-Apple-M1-Pro-macOS-Monterey-(12.1)-Setup]]
