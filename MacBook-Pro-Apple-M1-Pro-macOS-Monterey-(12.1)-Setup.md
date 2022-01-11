@@ -82,17 +82,22 @@ cd heliotrope
 
 2. *env local ...
 
-`cat .java-version` => 1.8
-`java --version`
-`jenv local ?.?.?`
+```
+cat .java-version 
+=> 1.8
+java --version
+jenv local ?.?.?
 
-`cat .node-version` => 14.18.2
-`node --version`
-`nodenv local ?.?.?`
+cat .node-version 
+=> 14.18.2
+node --version`
+nodenv local ?.?.?`
 
-`cat .ruby-version` => 2.7.4
-`ruby --version`
-`rbenv local ?.?.?`
+cat .ruby-version 
+=> 2.7.4
+ruby --version
+rbenv local ?.?.?
+```
 
 3. Bundler
 
