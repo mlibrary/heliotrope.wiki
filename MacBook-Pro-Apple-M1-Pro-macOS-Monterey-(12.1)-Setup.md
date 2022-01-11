@@ -71,11 +71,11 @@ I use Homebrew as my package manager.  If you don't you may find the rest of thi
 
 1. Clone
 
-`mkdir ~/github`
-`mkdir ~/github/mlibrary`
-`cd ~/github/mlibrary`
-`git clone https://github.com/mlibrary/heliotrope.git`
-`cd heliotrope`
+```mkdir ~/github
+mkdir ~/github/mlibrary
+cd ~/github/mlibrary
+git clone https://github.com/mlibrary/heliotrope.git
+cd heliotrope```
 
 2. *env local ...
 
