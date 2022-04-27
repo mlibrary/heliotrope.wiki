@@ -53,8 +53,11 @@ gem install bundler
 brew update # if you didn't just do it already
 
 # now I'll just chain all the other Homebrew packages here
-# note yarn also installs node at a much higher version than the production machines but it doesn't seem to matter
-brew install mysql clamav ffmpeg qpdf imagemagick v8 yarn redis
+# note 1: yarn also installs node at a much higher version than the production machines but it doesn't seem to matter
+# note 2: the Java port is the only pdftk in Homebrew, the installer mentioned in this SO post may be closer to what's in production:
+# https://stackoverflow.com/a/60889993
+# ... so using that is an alternative option for your dev environment
+brew install mysql clamav ffmpeg qpdf imagemagick v8 yarn redis pdftk-java
 
 bundle install
 
