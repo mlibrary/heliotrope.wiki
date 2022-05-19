@@ -1,6 +1,5 @@
 ## [[Table of Contents|Home]]   
 * [[Developer Guides|Developer-Guides]]
-* [[The Way|The-Way]]
 ---
 ## External Dependencies
 * [checkpoint](https://github.com/mlibrary/checkpoint)
