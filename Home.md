@@ -3,7 +3,6 @@ As we work to build a publishing platform using Samvera, this wiki is a place fo
 ## Table of Contents
 * [[Authentication Authorization Integration|Authentication-Authorization-Integration]]
     * [[Checkpoint Integration|Checkpoint-Integration]]
-    * [[Cosign Integration|Cosign-Integration]]
     * [[Embedded Discovery Service Integration|Embedded-Discovery-Service-Integration]]
     * [[Keycard Integration|Keycard-Integration]]
 * [[Background Jobs (Resque and Redis)|Background-Jobs]]
@@ -21,5 +20,4 @@ As we work to build a publishing platform using Samvera, this wiki is a place fo
 * [[Import records from CSV|Import-records-from-CSV-files]]
     * [[How to save an Excel sheet in CSV format|Save-Excel-Sheet-As-CSV]]
 * [[Static Pages and Blog|Static-Pages-and-Blog]]  
-* [[The Way|The-Way]]
 
